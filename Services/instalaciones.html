@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+
+        #imagenBanner{
+            margin: 0px;
+            padding: 0px !important;
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            object-position: right;
+
+        }
+@media (max-width: 768px) {
+
+h1 {
+    font-size: 1.2em;
+}
+
+#imagenBanner{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: right;
+    padding: 0px !important;
+}
+         }
+
+    .image-container {
+      position: relative;
+      width: 80%;
+      height: 400px; /* Altura de las imágenes */
+    }
+    .image-container img {
+      position: absolute;
+      width: 50%; /* Ancho de las imágenes */
+      height:400px; /* Que ocupen toda la altura */
+      z-index: -2; /* Coloca las imágenes detrás del cuadro */
+    }
+    .image1 {
+      left: 0;
+      width:200px;
+      margin-left: 10rem;
+    }
+    .image2 {
+       z-index: -1;
+    width:200px;
+
+    }    
+    
+    
+    .cuadro-naranja {
+      z-index: 1; /* Coloca el cuadro sobre las imágenes */
+      background-color: #FFA500; /* Color naranja */
+      padding: 20px;
+      text-align: center;
+      color: white;
+      font-size: 1.2rem;
+      height: 320px;
+      max-width: 400px;
+       margin: 22rem;
+      box-sizing: border-box; /* Incluye el padding en el cálculo del ancho */
+      opacity: 0.9; /* Opacidad del cuadro */
+      margin-top: -22rem;
+      margin-right: -20px;
+    }
+
+    .cuadro-naranja p{
+        font-size: 1.3rem;
+        text-align: left;
+       
+    }
+    .cuadro-naranja h3{
+        font-size: 1.7rem;
+        text-align: center;
+        padding: 2rem;
+        
+    }
+    
+    /* Opcional: Estilo para pantallas pequeñas */
+    @media (max-width: 600px) {
+      .cuadro-naranja {
+        margin: 50px;
+        margin-top: -22rem;
+        margin-right: -20px;
+        z-index: 1;
+        width:350px; /* Ajuste de ancho para pantallas pequeñas */
+        font-size: 1rem; /* Ajuste de fuente para pantallas pequeñas */
+        padding: 15px; /* Ajuste de padding */
+      }
+     
+    }
+
+    @media (max-width: 1920px) {
+      .cuadro-naranja {
+        margin-top: 5rem;
+        z-index: 1;
+        width:100%;
+        font-size: 2rem; /* Ajuste de fuente para pantallas pequeñas */
+        width: 800px;
+       
+      }
+      
+    .image-container img {
+      width: 100%; /* Ancho de las imágenes */
+      height:auto; /* Que ocupen toda la altura */
+      z-index: -2; /* Coloca las imágenes detrás del cuadro */
+    }
+    .image1 {
+      left: 0;
+      width:200px;
+      margin-left: 10rem;
+    }
+    }
+
+    .bg-brown {
+    background: #FFA500;
+}
+
+    /*foto fondo*/  
+    #para4{
+        background-image: url(banner-glc.webp);
+    }
+
+    .parallax {
+        height: 1000px; /* Ajusta la altura del contenedor */
+        background-attachment: fixed; /* Este es el truco para hacer el efecto parallax */
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+
+    .section1 {
+    background: url('../laser.jpg') no-repeat center center/cover;
+}
+.text-white {
+    color: white;
+}
+.card {
+    background: #f8f9fa;
+    border: none;
+    text-align: center;
+    height: 300px;
+    
+}
+.card h4 {
+    color: #000;
+}
+
+.card p{
+    color: #000;
+    text-align: start;
+}
+
+.card a{
+    background: #FFA500;
+    color: white;
+    padding: 5px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    width: 150px;   
+}
+
+hr{
+    border: 1px solid #ffff;  
+}
+
+    /*Navbar trannsparente*/
+    .navbar {
+        transition: background-color 0.3s ease;
+        
+      }
+  
+      .navbar-scrolled {
+        background: rgb(21,122,201);
+        background: linear-gradient(90deg, rgba(21,122,201,1) 14%, rgba(95,167,218,1) 48%, rgba(94,165,217,1) 87%);
+        
+      }
+
+      .logo {
+        width: 10rem;
+        height: auto;
+ 
+       }
+       /* Estilos para el dropdown-item */
+    .dropdown-item {
+        padding: 8px 16px;
+        text-decoration: none; /* Asegurarse de que no haya subrayado */
+        color: #000000; /* El color por defecto */
+        position: relative; /* Necesario para la línea en la parte inferior */
+    }
+    
+    /* Estilo para el hover */
+    .dropdown-item:hover {
+        color: #F5B700; /* Cambiar color cuando pasa el mouse */
+    }
+    
+    .dropdown-item:hover::after {
+        content: ""; /* Esto es necesario para crear la línea */
+        position: absolute;
+        bottom: 0; /* Poner la línea en la parte inferior */
+        left: 0;
+        width: 100%; /* Hacer que la línea ocupe todo el ancho del item */
+        height: 2px; /* Altura de la línea */
+        background-color: #F5B700; /* Color de la línea */
+    }
+    
+        /* Asegúrate de que tu clase tenga mayor especificidad */
+    .navbar .nav-item.titulo-menu .nav-link {
+        font-size: 1.3rem;
+        color: #000000;
+    }
+    
+    .navbar .nav-item.titulo-menu .nav-link:hover {
+        color: #886d19; /* El color que desees */
+    }
+    
+    @media (max-width: 991px) {
+        .navbar-nav {
+          justify-content: flex-end;
+        }
+      }
+
+      /* Cuando el navbar tenga fondo blanco al desplegarse */
+.navbar-open {
+    background-color: white;
+}
+
+/* Cuando el menú se abre, empujamos el contenido hacia abajo */
+body.navbar-open {
+    padding-top: 4rem; /* Ajusta el valor según el tamaño de tu navbar */
+}
+ 
+/* Estilo general para los elementos del menú */
+.nav-link {
+    position: relative; /* Necesario para colocar la línea debajo del texto */
+    padding-bottom: 5px; /* Espacio para la línea */
+    transition: color 0.3s ease; /* Transición de color */
+}
+
+/* Línea animada que aparece cuando se selecciona o se pasa el mouse */
+.nav-link::after {
+    content: ''; /* Necesario para crear un elemento vacío */
+    position: absolute;
+    bottom: 0; /* Coloca la línea en la parte inferior */
+    left: 0;
+    width: 0; /* Inicia con ancho 0 */
+   
+    background-color: #F5B700; /* Color de la línea */
+    transition: width 0.3s ease; /* Animación para el ancho */
+}
+
+/* Efecto de hover (cuando pasas el mouse por encima) */
+.nav-link:hover::after {
+    width: 100%; /* La línea se expande a todo el ancho del texto */
+}
+
+/* Efecto cuando el enlace está activo (seleccionado) */
+.nav-link.active::after {
+    width: 100%; /* La línea se expande a todo el ancho cuando está activo */
+}
+
+.card .btn {
+    display: block; /* Cambia el comportamiento del botón a bloque */
+     text-align: center; /* Centra el texto dentro del botón */
+    margin: 0 auto; /* Centra el botón en el contenedor */
+    margin-top: 20px; /* Espaciado para separar el botón del contenido */
+}
+    
+    </style>
+</head>
+<body>
+    
+    <div>
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+          <div class="container"> 
+            <a class="navbar-brand" href="index.html"><img src="logo-glc.webp" alt="Logo GLC" class="logo"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+              <ul class="navbar-nav ms-auto">
+                <li class="nav-item titulo-menu">
+                  <a class="nav-link" href="#">Inicio</a>
+                </li>
+                <li class="nav-item titulo-menu">
+                  <a class="nav-link" href="#">Nosotros</a>
+                </li>
+                <li class=" nav-link dropdown titulo-menu">
+                  <a class="dropdown-toggle" style="text-decoration: none; color: #000000; font-size: 1.3rem;
+        color: #000000;" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      Servicios
+                  </a>
+                  <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="#" onclick="cargarpaginaServicio1()">Servicio</a></li>
+                      <li><a class="dropdown-item" href="#" onclick="cargarpaginaServicio2()">Servicios</a></li>
+                      <li><a class="dropdown-item" href="#">Servicios</a></li>
+                  </ul>
+              </li>
+              <li class="nav-item titulo-menu">
+                <a class="nav-link" href="#">Experiencia</a>
+              </li>
+                <li class="nav-item titulo-menu">
+                  <a class="nav-link" href="#">Contacto</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </div>
+
+<div class="row m-0 p-0" data-aos="fade" data-aos-duration="1000">
+    <div class="col-12 m-0 p-0">
+        <img id="imagenBanner" style="object-position: center;" src="../banner-2-glc.webp" class="w-100" alt="SERVICIOS">
+    </div>
+    </div>
+</div> 
+
+<div class="container my-3" data-aos="fade-up">
+    <div class="row">
+        <div class="col-12">
+            <h1>
+                <lord-icon
+                    src="https://cdn.lordicon.com/setnwjdu.json"
+                    trigger="loop"
+                    delay="1000"
+                    colors="primary:#103c5a,secondary:#FFA500"
+                    style="width:80px;height:80px;padding-top:25px">
+                </lord-icon>
+                PAILERIA
+            </h1>
+            <p class="p-3">La pailería industrial es un proceso de fabricación y montaje de estructuras metálicas, como tanques, tuberías, ductos y soportes, mediante el corte, doblado y soldadura de láminas de metal. Este servicio es esencial en industrias como la petroquímica, alimentaria, farmacéutica y construcción, donde se requieren estructuras resistentes y personalizadas para soportar condiciones extremas.</p>
+        </div>
+    </div>
+</div>
+
+<!--
+<div class="image-container">
+    Imagen 1
+    Imagen 2
+    <img src="electricidad.webp" alt="Imagen 2" class="image2">
+</div>
+
+
+<div class="cuadro-naranja">
+    <h3></h3>
+    <p>Trazo, corte y soldadura de cúpulas, fabricación de boquilla en placa, rolado de serpentín, et</p>
+  </div>
+</div>--> 
+<!--
+<section class="container py-5 m-2">
+    <div class="row align-items-center">
+        <div class="col-md-6 d-flex flex-wrap gap-2 m-3 align-items-center">
+            <img src="../electricidad.webp" class="img-fluid rounded" alt="Trabajo en madera" style="width: 47%;">
+            <img src="../electricidad.webp" class="img-fluid rounded" alt="Taller de carpintería" style="width: 47%;">
+        </div>
+    </div>
+    <div class="row align-items-center">    
+        <div class="col-md-6 bg-brown text-white p-4 rounded">
+            <h2 style="text-align: center;">SOLDADURA Y PAILERÍA</h2>
+            <p>Trazo, corte y soldadura de cúpulas, fabricación de boquilla en placa, rolado de serpentín, etc.</p>
+         </div>
+    </div>
+</section>-->
+
+<section class=" section1 py-5 text-center">
+    <div class="row justify-content-center">
+        <div class="col-md-4 mb-3 p-5">
+            <div class="card p-4">
+                <h4>
+                <script src="https://cdn.lordicon.com/lordicon.js"></script>
+                <lord-icon
+                    src="https://cdn.lordicon.com/setnwjdu.json"
+                    trigger="loop"
+                    delay="1000"
+                    colors="primary:#103c5a,secondary:#FFA500"
+                    style="width:80px;height:80px;padding-top:25px;">
+                </lord-icon> <hr>
+                Diseño y Planificacion</h4>
+                <p>Elaboración de planos y estrategias para la fabricación de piezas metálicas personalizadas.</p>
+                <a href="#" class="btn text-center">Contåctanos</a>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3 p-5">
+            <div class="card p-3">
+                <h4>
+                    <lord-icon
+                    src="https://cdn.lordicon.com/setnwjdu.json"
+                    trigger="loop"
+                    delay="1000"
+                    colors="primary:#103c5a,secondary:#FFA500"
+                    style="width:80px;height:80px;padding-top:25px;">
+                </lord-icon> <hr>Corte de Láminas Metálicas</h4>
+                <p>Uso de maquinaria de precisión para cortes exactos que optimizan el material y la resistencia.</p>
+                <a href="#" class="btn">Contåctanos</a>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3 p-5">
+            <div class="card p-3">
+                <h4>
+                    <lord-icon
+                    src="https://cdn.lordicon.com/setnwjdu.json"
+                    trigger="loop"
+                    delay="1000"
+                    colors="primary:#103c5a,secondary:#FFA500"
+                    style="width:80px;height:80px;padding-top:25px;">
+                </lord-icon> <hr>Doblado y Conformado</h4>
+                <p>Modelado de piezas para crear estructuras metálicas adaptadas a cada necesidad.</p>
+                <a href="#" class="btn">Contåctanos</a>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3 p-5">
+            <div class="card p-3">
+                <h4>
+                    <lord-icon
+                    src="https://cdn.lordicon.com/setnwjdu.json"
+                    trigger="loop"
+                    delay="1000"
+                    colors="primary:#103c5a,secondary:#FFA500"
+                    style="width:80px;height:80px;padding-top:25px;">
+                </lord-icon> <hr>Soldadura y Ensamblaje</h4>
+                <p>Unión de componentes con técnicas avanzadas para garantizar firmeza y durabilidad.</p>
+                <a href="#" class="btn">Learn More</a>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3 p-5">
+            <div class="card p-3">
+                <h4>
+                    <lord-icon
+                    src="https://cdn.lordicon.com/setnwjdu.json"
+                    trigger="loop"
+                    delay="1000"
+                    colors="primary:#103c5a,secondary:#FFA500"
+                    style="width:80px;height:80px;padding-top:25px;">
+                </lord-icon> <hr>Aplicaciones industriales</h4>
+                <p>Fabricación de tanques, ductos, soportes y equipos para distintos sectores.</p>
+                <a href="#" class="btn">Contåctanos</a>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3 p-5">
+            <div class="card p-3">
+                <h4>
+                    <lord-icon
+                    src="https://cdn.lordicon.com/setnwjdu.json"
+                    trigger="loop"
+                    delay="1000"
+                    colors="primary:#103c5a,secondary:#FFA500"
+                    style="width:80px;height:80px;padding-top:25px;">
+                </lord-icon> <hr>Ventajas</h4>
+                <p>Alta precisión, personalización y cumplimiento de estándares internacionales.</p>
+                <a href="#" class="btn">Contåctanos</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container py-5">
+    <div class="row align-items-center">
+        <div class="col-md-6 d-flex flex-wrap">
+            <div class="row">
+                <div class="col-6 p-1">
+                    <img src="electricidad.webp" class="img-fluid rounded w-100" alt="Trabajo en madera">
+                </div>
+                <div class="col-6 p-1">
+                    <img src="electricidad.webp" class="img-fluid rounded w-100" alt="Taller de carpintería">
+                </div>
+                <div class="col-6 p-1">
+                    <img src="electricidad.webp" class="img-fluid rounded w-100" alt="Herramientas de carpintería">
+                </div>
+                <div class="col-6 p-1">
+                    <img src="electricidad.webp" class="img-fluid rounded w-100" alt="Más herramientas de carpintería">
+                </div>
+                
+            </div>
+        </div>
+        <div class="col-md-6 d-flex flex-wrap">
+            <div class="row">
+                <div class="col-6 p-1">
+                    <img src="electricidad.webp" class="img-fluid rounded w-100" alt="Trabajo en madera">
+                </div>
+                <div class="col-6 p-1">
+                    <img src="electricidad.webp" class="img-fluid rounded w-100" alt="Taller de carpintería">
+                </div>
+                <div class="col-6 p-1">
+                    <img src="electricidad.webp" class="img-fluid rounded w-100" alt="Herramientas de carpintería">
+                </div>
+                <div class="col-6 p-1">
+                    <img src="electricidad.webp" class="img-fluid rounded w-100" alt="Más herramientas de carpintería">
+                </div>
+            </div>
+        </div>
+        <!--<div class="col-md-6 bg-brown text-white p-4 rounded">
+            <h2 class="text-center">SOLDADURA Y PAILERÍA</h2>
+            <p>Trazo, corte y soldadura de cúpulas, fabricación de boquilla en placa, rolado de serpentín, etc.</p>
+        </div>-->
+    </div>
+</section>
+
+
+
+<!--Seccion foto fondo
+<div class="container-fluid p-5 parallax" id="para4"> 
+    <div class="container">
+        <div class="row justify-content-center" > 
+            <div class="col-12 col-md-6 text-center py-5 text-white">
+                <div class="container mt-4 justify-content-center">
+                    <div class="row">
+                        <div class="col-12 col-md-6 col-lg-3 mb-4">
+                            <div class="card">
+                                <p class="text-center m-4" style="color:#d63384"> 
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="5rem" height="5rem" fill="currentColor" class="bi bi-box-seam-fill" viewBox="0 0 16 16">
+                                        <path fill-rule="evenodd" d="M15.528 2.973a.75.75 0 0 1 .472.696v8.662a.75.75 0 0 1-.472.696l-7.25 2.9a.75.75 0 0 1-.557 0l-7.25-2.9A.75.75 0 0 1 0 12.331V3.669a.75.75 0 0 1 .471-.696L7.443.184l.01-.003.268-.108a.75.75 0 0 1 .558 0l.269.108.01.003zM10.404 2 4.25 4.461 1.846 3.5 1 3.839v.4l6.5 2.6v7.922l.5.2.5-.2V6.84l6.5-2.6v-.4l-.846-.339L8 5.961 5.596 5l6.154-2.461z"/>
+                                    </svg>  
+                                </p>
+                                <div class="card-body">
+                                    <h5 class="card-title text-center" >Envíos gratis</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-3 mb-4">
+                            <div class="card">
+                                <p class="text-center m-4" style="color:#fd7e14"> 
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="5rem" height="5rem" fill="currentColor" class="bi bi-check-circle-fill" viewBox="0 0 16 16">
+                                        <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
+                                    </svg>
+                                </p>
+                                <div class="card-body">
+                                    <h5 class="card-title text-center">Calidad garantizada</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-3 mb-4">
+                            <div class="card">
+                                <p class="text-center m-4" style="color:#dc3545"> 
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="5rem" height="5rem" fill="currentColor" class="bi bi-alarm-fill" viewBox="0 0 16 16">
+                                        <path d="M6 .5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 0 1H9v1.07a7.001 7.001 0 0 1 3.274 12.474l.601.602a.5.5 0 0 1-.707.708l-.746-.746A6.97 6.97 0 0 1 8 16a6.97 6.97 0 0 1-3.422-.892l-.746.746a.5.5 0 0 1-.707-.708l.602-.602A7.001 7.001 0 0 1 7 2.07V1h-.5A.5.5 0 0 1 6 .5m2.5 5a.5.5 0 0 0-1 0v3.362l-1.429 2.38a.5.5 0 1 0 .858.515l1.5-2.5A.5.5 0 0 0 8.5 9zM.86 5.387A2.5 2.5 0 1 1 4.387 1.86 8.04 8.04 0 0 0 .86 5.387M11.613 1.86a2.5 2.5 0 1 1 3.527 3.527 8.04 8.04 0 0 0-3.527-3.527"/>
+                                    </svg>  
+                                </p>
+                                <div class="card-body">
+                                    <h5 class="card-title text-center">Recibe de 24/48 horas</h5>
+                                </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-lg-3 mb-4">
+                                <div class="card">
+                                    <p class="text-center m-4" style="color:#ffc107"> 
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="5rem" height="5rem" fill="currentColor" class="bi bi-cart-fill" viewBox="0 0 16 16">
+                                            <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+                                        </svg>
+                                    </p>
+                                    <div class="card-body">
+                                        <h5 class="card-title text-center">Ordena ahora</h5>
+                                    </div>
+                                </div>
+                            </div>        
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+-->
+
+
+
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</script>
+<!-- Script para cambiar el navbar con el scroll -->
+<script>
+  // Función que se ejecuta cuando el usuario hace scroll
+  window.onscroll = function() {toggleNavbar()};
+
+  function toggleNavbar() {
+    var navbar = document.querySelector('.navbar');
+    if (window.pageYOffset > 50) {  // Cambia el valor según lo que desees
+      navbar.classList.add('navbar-scrolled');
+    } else {
+      navbar.classList.remove('navbar-scrolled');
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    const navbarToggler = document.querySelector('.navbar-toggler');
+    const body = document.body;
+    const navbar = document.querySelector('.navbar');
+
+    navbarToggler.addEventListener('click', function () {
+        // Alterna la clase navbar-open en el body
+        body.classList.toggle('navbar-open');
+        
+        // Alterna la clase en el navbar para cambiar el fondo
+        navbar.classList.toggle('navbar-open');
+    });
+});
+
+</script>
+</html>

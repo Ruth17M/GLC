@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+  <div>
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><img src="logo-glc.webp" alt="Logo GLC" class="logo"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item titulo-menu">
+              <a class="nav-link" href="#">Inicio</a>
+            </li>
+            <li class="nav-item titulo-menu">
+              <a class="nav-link" href="#">Nosotros</a>
+            </li>
+            <li class="nav-item dropdown titulo-menu">
+              <a class="nav-link active dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Servicios
+              </a>
+              <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#" onclick="cargarpaginaServicio1()">Servicio</a></li>
+                  <li><a class="dropdown-item" href="#" onclick="cargarpaginaServicio2()">Servicios</a></li>
+                  <li><a class="dropdown-item" href="#">Servicios</a></li>
+              </ul>
+          </li>
+          <li class="nav-item titulo-menu">
+            <a class="nav-link" href="#">Experiencia</a>
+          </li>
+            <li class="nav-item titulo-menu">
+              <a class="nav-link" href="#">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+
+  <div class="trapecio-gris"></div>
+  
+  <div class="banner d-none d-md-block">
+    
+    <div class="trapecio">
+      
+      <h1 style="color: #fff;">Transformando el futuro</h1>
+      <h2 style="color: #fff;">EMPRESARIOS MEXICANOS <br>
+        Con más de 40 años de experiencia <br>
+        Comprometidos con la calidad y el crecimiento de la industria nacional
+      </h2>
+        <button class="contact-btn">Contáctanos</button>
+
+    </div>
+
+    <div class="image-container"></div>
+  </div>
+
+  <div class="d-md-none franja-celular text-center">
+    <br>
+    <br>
+    <h1>Transformando el futuro</h1>
+    <h2>Comprometidos con la calidad y el crecimiento de la industria nacional</h2>
+    <button class="contact-btn">Contáctanos</button>
+</div>
+
+ 
+
+  <div class="franja-inicio">
+    GLC CONSTRUCTION COMPANY
+    
+  </div>
+
+  <!-- Nueva sección: ¿Por qué elegirnos? -->
+  <div class="features-section">
+    <h2>¿Por qué elegirnos?</h2>
+    <p class="company-description">En GLC Construction Company nos apasiona entregar resultados excepcionales, con un enfoque total en calidad y satisfacción del cliente. <br><strong>Tu proyecto es nuestra prioridad.</strong></p>
+    <div class="features-container">
+        <div class="feature-card">
+            <div class="feature-icon">
+                <lord-icon src="https://cdn.lordicon.com/bvficftx.json" trigger="hover" style="width:100px;height:100px" colors="primary:#3066B4,secondary:#00000"></lord-icon>
+            </div>
+            <h3>Calidad garantizada</h3>
+            <p>Ofrecemos productos y servicios con los más altos estándares de calidad. ¡Nada menos que lo mejor para ti!</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">
+                <lord-icon src="https://cdn.lordicon.com/gwzahjyg.json" trigger="hover" style="width:100px;height:100px" colors="primary:#3066B4,secondary:#00000"></lord-icon>
+            </div>
+            <h3>Experiencia</h3>
+            <p>Con más de 20 años de trayectoria, nuestro equipo es sinónimo de experiencia y confiabilidad en cada proyecto.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">
+                <lord-icon src="https://cdn.lordicon.com/ysgvzzzm.json" trigger="hover" style="width:100px;height:100px" colors="primary:#3066B4,secondary:#00000"></lord-icon>
+            </div>
+            <h3>Proyectos exitosos</h3>
+            <p>Hemos completado una amplia variedad de proyectos exitosos que reflejan nuestra dedicación y profesionalismo en diferentes industrias.</p>
+        </div>
+    </div>
+  </div>
+
+  <!--Seccion foto fondo-->
+  <div class="container-fluid p-5 parallax" id="para4"> 
+    <div class="container">
+        <div class="row justify-content-center" style="margin-top: 4rem;"> 
+            <div class="col-12 col-md-6 text-center mt-2 py-5 text-white">
+              <h1><strong>Innovación y calidad en cada proyecto</strong></h1>
+            </div>
+        </div>
+    </div>
+</div>
+
+  <!-- Nueva sección: Nuestros Servicios -->
+  <div class="services-section">
+    <div class="services-content">
+      <h2>NUESTROS SERVICIOS</h2>
+      <div class="service-item">
+        <img src="laser.jpg" alt="Servicio 1" class="img-derecha">
+        <div class="service-content">
+          <h3>
+            <lord-icon src="https://cdn.lordicon.com/fwkrbvja.json" trigger="hover" stroke="light" colors="primary:#3066B4,secondary:#F5C54D" style="width:3rem;height:3rem">
+            </lord-icon>
+            Corte con plasma</h3>
+          <p>Ofrecemos servicios de corte con plasma de alta precisión, ideales para una amplia variedad de materiales.</p>
+          <button class="contact-btn">Contáctanos</button>
+        </div>
+      </div>
+
+
+      <div class="service-item">
+        <div class="service-content">
+          <h3 style=" font-size: 28px;
+          color: #333;
+          margin: 10px 0;">
+            <lord-icon src="https://cdn.lordicon.com/setnwjdu.json" trigger="hover" stroke="light" colors="primary:#3066B4,secondary:#F5C54D" style="width:3rem;height:3rem">
+            </lord-icon>
+            Paileria</h3>
+          <p style=" font-size: 18px;
+          color: #666;
+          text-align: start;">Nuestros expertos en pailería garantizan la máxima calidad y durabilidad en cada proyecto.</p>
+          <button class="contact-btn">Contáctanos</button>
+        </div>
+        <img src="paileria.webp" alt="Servicio 2" class="img-izquierda">
+         
+      </div>
+      <div class="service-item">
+        <img src="rolado.webp" alt="Servicio 3" class="img-derecha">
+        <div class="service-content">
+          <h3>
+            <lord-icon src="https://cdn.lordicon.com/ysgvzzzm.json" trigger="hover" stroke="light" colors="primary:#3066B4,secondary:#F5C54D" style="width:3rem;height:3rem">
+            </lord-icon>
+            Rolado de placa</h3>
+          <p>Proporcionamos servicios de rolado de placa con tecnología avanzada para satisfacer tus necesidades.</p>
+          <button class="contact-btn">Contáctanos</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Nueva sección: Nuestras Instalaciones -->
+  <div class="instalaciones-section">
+    <div class="instalaciones-content">
+      <h2>NUESTRAS INSTALACIONES</h2>
+      <div class="gallery">
+        <img src="glcfoto.webp" alt="Instalación 1">
+        <img src="glc.webp" alt="Instalación 2">
+        <img src="glc.webp" alt="Instalación 3">
+        <img src="glcfoto.webp" alt="Instalación 4">
+      </div>
+      <button class="ubicacion-btn">Ver Ubicación</button>
+    </div>
+  </div>
+
+   <!-- Nueva sección: Llamada a la Acción -->
+   <div class="cta-section">
+    <div class="cta-content">
+      <h2>¡Transformemos tus ideas en realidad!</h2>
+      <p>Contacta con nosotros hoy mismo para discutir tu próximo proyecto y descubre cómo podemos ayudarte a alcanzarlo.</p>
+      <button class="cta-btn">Contáctanos</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container-fluid piedepagina text-white">
+      <div class="container">
+          <div class="row">
+
+              <div class="col-12 col-md-3">
+                      <a href="index.html"><img src="logo-glc.svg" alt="Logo GLC" class="logo-footer"></a>
+              </div>  
+
+              <div class="col-12 col-md-3 my-3 vertical" style="
+              padding-top: 30px;
+              padding-bottom: 10px; padding-left: 30px;">
+                  <p class="titulo-footer">
+                      <lord-icon
+                      src="https://cdn.lordicon.com/lemrzdkt.json"
+                      trigger="hover"
+                      colors="primary:#3066B4,secondary:#F5C54D"
+                      style="width:3rem;height:3rem;">
+                  </lord-icon>
+                  CONTÁCTANOS</p>
+                  <br>
+                  <a href="" class="text-white" style="text-decoration: none; padding-left: 1rem;"><i class="bi bi-telephone-fill" style="color: #F5C54D;"></i> ( 01-464) 647-0348</i></a><br> 
+                  <a href="https://maps.app.goo.gl/TWs8bavMKbYjc7St8" class="text-white" style="text-decoration: none; padding-left: 1rem;"><i class="bi bi-geo-alt-fill" style="color: #F5C54D;"></i> Visítanos <strong style="color: #F5C54D;">AQUÍ</strong></a>  
+              </div>
+              
+
+              <div class="col-12 col-md-3 my-3 vertical">
+                  <p class="titulo-footer" style="
+                  padding-top: 30px;
+                  padding-bottom: 10px; padding-left: 30px;">
+                      <lord-icon
+                      src="https://cdn.lordicon.com/sjoccsdj.json"
+                      trigger="hover"
+                      colors="primary:#3066B4,secondary:#F5C54D"
+                      style="width:3rem;height:3rem">
+                  </lord-icon> PRIVACIDAD</p>
+                  <a href="aviso" class="text-white" style="text-decoration: none; padding-left: 2rem;" onclick="cargarpaginaTerminos()"><i class="bi bi-shield-fill-check" style="color: #F5C54D;"></i> Términos y condiciones</a><br>   
+                  <a href="terminos" class="text-white" style="text-decoration: none; padding-left: 2rem;" onclick="cargarpaginaPoliticas()"><i class="bi bi-lock-fill" style="color: #F5C54D;"></i> Políticas de privacidad</a><br>
+                  <a href="terminos" class="text-white" style="text-decoration: none; padding-left: 2rem;" onclick="cargarpaginaFicha()"><i class="bi bi-postcard-fill" style="color: #F5C54D;"></i> Ficha técnica</a><br>      
+              </div>
+  
+              <div class="col-12 col-md-3 my-3 vertical" style="
+              padding-top: 30px;
+              padding-bottom: 10px; padding-left: 30px;"> 
+                  <p class="titulo-footer">
+                      <lord-icon
+                      src="https://cdn.lordicon.com/fozsorqm.json"
+                      trigger="hover"
+                      colors="primary:#3066B4,secondary:#F5C54D"
+                      style="width:3rem;height:3rem;padding-left: 0px;">
+                  </lord-icon>
+                  SÍGUENOS EN REDES
+              </p>  
+                  <a class="iconoredes hvr-grow" href="https://www.facebook.com/gruasagm" target="_blank" rel="noopener noreferrer" style="margin: -1rem;">
+                      <lord-icon
+                          src="https://cdn.lordicon.com/cxauoejw.json"
+                          trigger="hover"
+                          colors="primary:#3066B4,secondary:#F5C54D"
+                          style="width:5rem;height:5rem;">
+                      </lord-icon>
+                  </a>        
+                  &nbsp;
+                  <a class="iconoredes hvr-grow" href="https://www.flickr.com/photos/132465235@N06/" target="_blank" rel="noopener noreferrer" style="margin: rem;">
+                      <lord-icon
+                          src="https://cdn.lordicon.com/kzccaxpj.json"
+                          trigger="hover"
+                          colors="primary:#3066B4,secondary:#F5C54D"
+                          style="width:5rem;height:5rem;">
+                      </lord-icon>
+                  </a>   
+                  &nbsp;
+                  <a  class="iconoredes hvr-grow" href="https://www.linkedin.com/in/gr%C3%BAas-agm-salamanca-b73620104/" target="_blank" rel="noopener noreferrer" style="margin: -1rem;">
+                      <lord-icon
+                          src="https://cdn.lordicon.com/dsdlqjde.json"
+                          trigger="hover"
+                          colors="primary:#3066B4,secondary:#F5C54D"
+                          style="width:5rem;height:5rem;">
+                      </lord-icon>
+                  </a>             
+                  &nbsp;
+                  <a class="iconoredes hvr-grow" href="https://www.youtube.com/channel/UCxaPUd413qCP70K7EwpX2Iw?view_as=subscriber" target="_blank" rel="noopener noreferrer" style="margin: -.5rem;">
+                      <lord-icon
+                          src="https://cdn.lordicon.com/gvdkosit.json"
+                          trigger="hover"
+                          colors="primary:#3066B4,secondary:#F5C54D"
+                          style="width:5rem;height:5rem;">
+                      </lord-icon>
+                  </a>                 
+              </div>
+            
+          </div>     
+          
+          <div class="row my-5">
+              <div class="col-12 text-center">
+                  <hr style="color: #D9D9D9; height: 2px;">
+                  <p class="text-white"> TRGD | © Todos los derechos reservados</p>    
+              </div>
+          </div>  
+      </div>
+  </div>
+  </footer>
+</body>
+
+<script src="https://cdn.lordicon.com/lordicon.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
+<script>
+function deferIframe() {
+  var iframeElem = document.getElementsByTagName('iframe');
+  for (var i = 0; i < iframeElem.length; i++) {
+    if (iframeElem[i].getAttribute('data-src')) {
+      iframeElem[i].setAttribute('src', iframeElem[i].getAttribute('data-src'));
+    } 
+  }
+}
+window.onload = deferIframe;
+
+  </script>
+  <!-- Script para cambiar el navbar con el scroll -->
+  <script>
+    // Función que se ejecuta cuando el usuario hace scroll
+    window.onscroll = function() {toggleNavbar()};
+
+    function toggleNavbar() {
+      var navbar = document.querySelector('.navbar');
+      if (window.pageYOffset > 50) {  // Cambia el valor según lo que desees
+        navbar.classList.add('navbar-scrolled');
+      } else {
+        navbar.classList.remove('navbar-scrolled');
+      }
+    }
+  </script>
+       
+</html>

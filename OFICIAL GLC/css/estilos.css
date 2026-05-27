@@ -1,0 +1,1621 @@
+body {
+  overflow-x: hidden;
+  width: 100vw; /* Asegura que el ancho no exceda la pantalla */
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  font-family: 'Monserrat', sans-serif;
+  position: relative;
+
+
+      .custom-container {
+          width: 70%;
+          margin: auto;
+      }
+  }  
+
+
+  /*ANIMACIONEs*/
+  @keyframes slideIn {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.entrada {
+    animation: slideIn 1s ease-out;
+}
+
+@keyframes dropDown {
+  from {
+      transform: translateY(-100%);
+      opacity: 0;
+  }
+  to {
+      transform: translateY(0);
+      opacity: 1;
+  }
+}
+
+.img-cae {
+  animation: dropDown 1s ease-out;
+}
+
+  /*boton whatssap*/
+  #botonWhatsApp {
+    position: fixed;
+    z-index: 1000;
+    bottom: 20px;
+    right: 15px;
+    width: 80px;
+}
+
+@media only screen and (max-width: 768px) {
+  #botonWhatsApp {
+      width: 50px;
+      height: 50px;
+      margin: 10px;
+  }
+}
+
+  /*banner*/
+
+
+  .titulo-celular{
+    color: #000;
+    font-size: 1.5rem;
+  }
+
+  .titulo-banner{
+      font-size: 3rem;
+      font-family: 'Roboto Condensed', sans-serif;
+      height: 50vh;
+  }
+
+
+  @media screen and (max-width: 550px) {
+      .titulo-banner{
+          font-size: 2rem;
+      }
+      
+  }
+
+  /*text conocenos*/
+  .text-nosotros {
+    font-size: 1.5rem;
+    padding: 30px;
+    margin-top: 2rem !important; /* Se corrige el error de unidad */
+    text-align: left; /* Asegura que el texto quede alineado a la izquierda en desktop */
+}
+
+/* Ajustes para desktop (pantallas mayores a 768px) */
+@media screen and (min-width: 769px) {
+    .text-container {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        text-align: left;
+    }
+
+}
+
+/*titulo banner paginas*/
+  .titulo-banner1{
+    font-size: 4rem; 
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7); 
+    margin-bottom: 2rem;
+
+}
+
+
+ 
+  .text-nosotros {
+      font-size: 1.2rem; /* Reducir un poco el tamaño en móviles */
+      margin: 20px; /* Ajuste para evitar demasiado espacio */
+      text-align: center; /* Centrar en móviles */
+  }
+
+  .text-container {
+      display: flex !important;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+  }
+
+  .about-us-image {
+      width: 150px; /* Hacer que la imagen se ajuste mejor */
+      height: 200px;
+      display: block;
+      margin: 20px auto;
+  }
+
+
+
+/*Navbar trannsparente*/
+/* Navbar General */
+.navbar {
+  transition: background-color 0.3s ease;
+}
+
+/* Navbar con fondo cuando se hace scroll */
+.navbar-scrolled {
+  background: rgb(21,122,201);
+  background: linear-gradient(90deg, rgba(21,122,201,1) 14%, rgba(95,167,218,1) 48%, rgba(94,165,217,1) 87%);
+}
+
+/* Ajustar logo */
+.logo {
+  width: 10rem; /* Tamaño por defecto */
+  height: auto;
+}
+
+/* Para pantallas pequeñas, reducir el tamaño del logo */
+@media (max-width: 768px) {
+  .logo {
+      width: 7rem;
+  }
+}
+
+/* Ajustes para el dropdown en móviles */
+@media (max-width: 991px) {
+  .navbar-nav {
+      text-align: center; /* Centra los elementos en el menú colapsado */
+  }
+  
+  .dropdown-menu {
+      text-align: center;
+      width: 100%; /* Hacer que el menú dropdown ocupe todo el ancho */
+  }
+}
+
+/* Efectos para los ítems del menú */
+.nav-item .nav-link {
+  font-size: 1.3rem;
+  color: #1d1c1c;
+  position: relative;
+  padding-bottom: 5px;
+  transition: color 0.3s ease;
+}
+
+.nav-item .nav-link:hover {
+  color: #e4b31f;
+}
+
+/* Línea animada debajo de los enlaces */
+.nav-item .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #F5B700;
+  transition: width 0.3s ease;
+}
+
+.nav-item .nav-link:hover::after,
+.nav-item .nav-link.active::after {
+  width: 100%;
+}
+
+/* Botón de menú en móviles */
+.navbar-toggler {
+  border: none;
+  outline: none;
+}
+
+/* Cuando el menú se abre, el fondo cambia */
+.navbar-open {
+  background-color: white;
+}
+
+/* Ajuste de padding cuando el navbar está abierto */
+body.navbar-open {
+  padding-top: 4rem;
+}
+
+/* Hacer que el dropdown tenga una mejor animación */
+.dropdown-item {
+  padding: 8px 16px;
+  text-decoration: none;
+  color: #000;
+  position: relative;
+}
+
+/* Efecto hover en los dropdown */
+.dropdown-item:hover {
+  color: #F5B700;
+}
+
+.dropdown-item:hover::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #F5B700;
+}
+
+/* Asegurar que el menú colapsado se expanda correctamente en móviles */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background: white
+     }
+
+
+.navbar.navbar-scrolled .navbar-collapse {
+  background: transparent !important;
+}
+
+}
+
+/*SLIDERS CELULAR*/
+#elementosSlider1, #elementosSlider2, #elementosSlider3, #elementosSlider4 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+}
+
+.tituloCarrusel {
+  font-family: var(--fuenteprincipal);
+  color: white;
+  font-size: 4rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.subtituloCarrusel {
+  color: white;
+  font-size: 1.5em;
+  font-family: var(--fuentesecundaria);
+  text-align: center;
+}
+
+/*Pagina de inicio*/
+  .parallax {
+      background-image: url('../imagenes/laser.jpg'); /* Pon aquí la URL de tu imagen */
+      height: 500px; /* Ajusta la altura del contenedor */
+      background-attachment: fixed; /* Este es el truco para hacer el efecto parallax */
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+
+    /* Estilos para el banner */
+
+.banner {
+  position: relative;
+  width: 100%;
+  height: 500px; /* Altura total del banner */
+  object-fit: cover;
+  margin-top: 120px;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+/* Trapecio arriba a la derecha */
+.trapecio-gris {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 10% 100%);
+  background-color: cornflowerblue; /* Color gris */
+  width: 100rem; /* Ancho del trapecio */
+  height: 430px; /* Altura ajustada */
+  position: absolute;
+  top: 0px; /* Distancia desde la parte superior (debajo de la imagen del banner) */
+  right:0; /* Alineado a la derecha */
+  left: 850px;
+  z-index: -1; /* Asegura que esté debajo del navbar */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Sombra suave */
+}
+
+
+.trapecio {
+  background-color: #F5B700; /* Color del trapecio */
+  clip-path: polygon(0 0, 80% 0, 100% 100%, 0 100%);
+  width: 50rem; /* Ancho del trapecio */
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 100px;
+  box-sizing: border-box;
+  z-index: 2;
+  position: relative;
+  padding-left: 25px; /* Ajusta el espacio a la izquierda */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Sombra suave */
+}
+
+.trapecio h1 h2 h3 {
+  font-size: 2.5rem;
+  color: #FFF; /* Color blanco para el título */
+  font-weight: bold; /* Negritas para el título */
+  color: #FFF;
+}
+
+.trapecio p {
+  margin: 10px 0 0;
+  font-size: 1rem;
+  color: #FFF; /* Color blanco para el párrafo */
+  font-weight: normal; /* Título en estilo normal */
+}
+
+.trapecio .contact-btn {
+  display: block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background-color: #FFF; /* Color de fondo blanco */
+  color: #F5B700; /* Color del texto amarillo */
+  font-size: 1rem;
+  border: none;
+  width: 200px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  border-radius: 25px;
+  z-index: 10;
+}
+
+.trapecio .contact-btn:hover {
+  background-color: #F5B700; /* Fondo amarillo al hacer hover */
+  color: #FFF; /* Texto blanco al hacer hover */
+}
+
+.image-container {
+  position: absolute;
+  top: 20px; /* Deja un espacio de 2 cm arriba */
+  bottom: 20px; /* Deja un espacio de 2 cm abajo */
+  right: 4cm; /* Deja un espacio de 4 cm a la derecha */
+  left: 250px;
+  width: calc(100% - 150px - 4cm); /* Ajusta el ancho restante de la imagen */
+  background-image: url('../imagenes/glc.webp'); /* Cambia a tu imagen */
+  background-size: cover;
+  background-position: center 70%;
+  z-index: 0; /* Asegura que esté detrás del trapecio */
+  transition: box-shadow 0.3s ease; /* Transición suave */
+}
+
+.image-container::before {
+  content: '';
+  position: absolute;
+  top: -5px; /* Ajusta la posición vertical */
+  right: -10px; /* Ajusta la posición horizontal */
+  width: calc(20% + 10px); /* Ancho del borde horizontal */
+  height: 10px; /* Altura del borde horizontal */
+  background-color: #F5B700; /* Color amarillo */
+  z-index: 2; /* Asegura que esté encima de la imagen */
+}
+
+.image-container::after {
+  content: '';
+  position: absolute;
+  top: 0; /* Ajusta la posición vertical */
+  right: -10px; /* Ajusta la posición horizontal */
+  width: 10px; /* Ancho del borde vertical */
+  height: calc(30%); /* Altura del borde vertical */
+  background-color: #F5B700; /* Color amarillo */
+  z-index: 2; /* Asegura que esté encima de la imagen */
+}
+
+.image-container:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Sombra al pasar el cursor */
+}
+
+.franja-inicio {
+  background-color: #F66C28; /* Color de la franja */
+  padding: 50px;
+  text-align: center;
+  color: #FFF; /* Color del texto */
+  font-weight: bold;
+  font-size: 2rem;
+  flex-shrink: 0;
+  margin-top: 100px;
+}
+
+
+@media screen and (max-width: 450px) {
+  .franja-inicio {
+    background-color: #F66C28; /* Color de la franja */
+    padding: 50px;
+    text-align: center;
+    color: #FFF; /* Color del texto */
+    font-weight: bold;
+    font-size: 2rem;
+    flex-shrink: 0;
+    margin-top: 0px;
+  }
+  }
+  
+
+
+
+/*Franja celular*/
+.franja-celular {
+  background-color: #F5B700; /* Color de la franja */
+  padding: 50px;
+  text-align: start;
+  color: #FFF; /* Color del texto */
+  font-weight: bold;
+  font-size: 2rem;
+  flex-shrink: 0;
+  height: 500px;
+}
+.franja-celular .contact-btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background-color: #FFF; /* Color de fondo blanco */
+  color: #F5B700; /* Color del texto amarillo */
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  border-radius: 25px;
+}
+
+.franja-celular .contact-btn:hover {
+  background-color: #F5B700; /* Fondo amarillo al hacer hover */
+  color: #FFF; /* Texto blanco al hacer hover */
+}
+
+/* Nueva sección: ¿Por qué elegirnos? */
+.features-section {
+  background-color: rgba(245, 183, 0, 0.2); /* Color amarillo claro medio transparente */
+  padding: 50px 20px;
+  border-radius: 0px; /* Bordes redondeados */
+  text-align: center;
+  margin: 40px auto; /* Centramos la sección horizontalmente */
+  max-width: 1200px; /* Ancho máximo para que no se extienda demasiado en pantallas grandes */
+}
+
+.features-section h2 {
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 20px; /* Espacio debajo del título */
+}
+
+.features-section p {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 20px; /* Espacio debajo del título */
+}
+
+.company-description {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 30px; /* Espacio debajo del párrafo */
+  text-align: start;
+}
+
+.features-container {
+  display: flex;
+  justify-content: space-around; /* Espacio uniforme entre elementos */
+  flex-wrap: wrap; /* Permite que los elementos se ajusten en pantallas pequeñas */
+  gap: 20px;
+}
+
+.feature-card {
+  background-color: rgba(245, 183, 0, 0.5); /* Color amarillo claro medio transparente */
+  border-radius: 0px; /* Bordes redondeados */
+  padding: 20px;
+  width: 300px; /* Ancho de cada card */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave */
+  border-radius: 20px
+  
+}
+
+.feature-icon {
+  margin-bottom: 15px;
+  z-index: -1;
+}
+
+.feature-card h3 {
+  font-size: 24px;
+  color: #333;
+  margin: 10px 0; /* Espacio alrededor del título */
+}
+
+.feature-card p {
+  font-size: 16px;
+  color: #333;
+  text-align: start;
+}
+
+/* Nueva sección: Nuestros Servicios */
+.services-section {
+  padding-top:20px;
+  background-color: #fff; /* Fondo blanco */
+  text-align: center;
+}
+
+.services-content{
+  margin: 0 auto; /* Centrar la sección horizontalmente */
+}
+
+.services-section h2 {
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 40px; /* Espacio debajo del título */
+  margin-top: 40px;
+}
+
+.service-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 0;
+  /* border-bottom: 1px solid #e0e0e0; Línea de separación */
+}
+
+.service-item:last-child {
+  border-bottom: none; /* Quita la línea del último elemento */
+}
+
+.img-derecha{
+  border-top-right-radius: 20px; 
+  border-bottom-right-radius: 20px;
+}
+
+.img-izquierda{
+  border-top-left-radius: 0px; 
+  border-bottom-left-radius: 0px;
+}
+.service-item img {
+  width: 50%; /* Ancho fijo de la imagen */
+  height: 250px; /* Altura fija de la imagen */
+  object-fit: cover; /* Ajusta la imagen sin distorsionar */
+  margin-left: -20px;
+  
+}
+
+.service-content {
+  width: 50%; /* Ancho del contenido */
+  text-align: left;
+  padding-left: 20px;
+}
+
+
+.service-content h3 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.service-content p {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.service-content .contact-btn {
+  padding: 10px 20px;
+  background-color: #F5B700; 
+  color: #FFF;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 25px; 
+  font-weight: bold;
+}
+
+.service-content .contact-btn:hover {
+  background-color: #FFF; 
+  color: #F5B700;
+}
+
+
+/* Nueva sección: Nuestras Instalaciones */
+.instalaciones-section {
+  padding: 50px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.instalaciones-content {
+  max-width: 1200px; 
+  margin: 0 auto;
+}
+
+.instalaciones-section h2 {
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 40px; 
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; /* Espacio entre las imágenes */
+  justify-content: center;
+}
+
+.gallery img {
+  width: calc(50% - 20px); /* Ancho de cada imagen */
+  height: 300px; /* Altura fija de las imágenes */
+  object-fit: cover; /* Ajusta la imagen sin distorsionar */
+  border-radius: 20px;
+
+}
+
+.ubicacion-btn {
+  padding: 15px 30px;
+  background-color: #F5B700; /* Mismo color amarillo que el trapecio */
+  color: #FFF;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 25px; 
+  text-transform: uppercase;
+  font-weight: bold;
+  margin-top: 30px;
+}
+
+.ubicacion-btn:hover {
+  background-color: #FFF; 
+  color: #F5B700; 
+}
+
+/* Nueva sección */
+.cta-section {
+  padding: 100px 20px;
+  background-image: url('../imagenes/glc.webp');
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  position: relative;
+}
+
+.cta-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Oscurecer con transparencia */
+  z-index: 1;
+}
+
+.cta-content {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+}
+
+.cta-section h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.cta-section p {
+  font-size: 24px;
+  margin-bottom: 40px;
+}
+
+.cta-btn {
+  padding: 15px 30px;
+  background-color: #F5B700; /* Mismo color amarillo que el trapecio */
+  color: #FFF;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  border-radius: 25px; /* Botón redondeado */
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.cta-btn:hover {
+  background-color: #FFF; /* Fondo blanco al hacer hover */
+  color: #F5B700; /* Texto amarillo al hacer hover */
+}
+
+
+
+/*pie de pagina*/
+footer{
+  background: rgb(94,165,216);
+  bottom: 0;
+  width: 100%;
+  font-family: Roboto Condensed,serif;
+}
+
+.logo-footer {
+max-width: 30rem;
+margin: 2px;
+padding-top: 30px;
+padding-bottom: 10px;
+        }
+
+
+.vertical{
+border-left: .5px solid #D9D9D9;
+height: 15rem;
+opacity: 80%
+  }
+
+@media screen and (max-width: 550px) {
+.vertical{
+  border-left: 0px solid #000;
+}
+.trapecio-gris{
+  display: none;
+}
+}
+
+/* Nueva sección: Nuestros Servicios */
+.services-section {
+padding-top:20px;
+background-color: #fff; /* Fondo blanco */
+text-align: center;
+}
+
+.services-content{
+margin: 0 auto; /* Centrar la sección horizontalmente */
+}
+
+.services-section h2 {
+font-size: 36px;
+color: #333;
+margin-bottom: 40px; /* Espacio debajo del título */
+margin-top: 40px;
+}
+
+.service-item {
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 30px 0;
+/* border-bottom: 1px solid #e0e0e0; Línea de separación */
+}
+
+.service-item:last-child {
+border-bottom: none; /* Quita la línea del último elemento */
+}
+
+.img-derecha{
+border-top-right-radius: 20px; 
+border-bottom-right-radius: 20px;
+}
+
+.img-izquierda{
+border-top-left-radius: 20px; 
+border-bottom-left-radius: 20px;
+}
+.service-item img {
+width: 50%; /* Ancho fijo de la imagen */
+height: 250px; /* Altura fija de la imagen */
+object-fit: cover; /* Ajusta la imagen sin distorsionar */
+margin-left: -20px;
+
+}
+
+.service-content {
+width: 50%; /* Ancho del contenido */
+text-align: left;
+padding-left: 20px;
+}
+
+
+.service-content h3 {
+font-size: 28px;
+color: #333;
+margin-bottom: 10px;
+}
+
+.service-content p {
+font-size: 18px;
+color: #666;
+margin-bottom: 20px;
+}
+
+.service-content .contact-btn {
+padding: 10px 20px;
+background-color: #F5B700; 
+color: #FFF;
+font-size: 1rem;
+border: none;
+cursor: pointer;
+border-radius: 25px; 
+font-weight: bold;
+}
+
+.service-content .contact-btn:hover {
+background-color: #FFF; 
+color: #F5B700;
+}
+
+
+/* Nueva sección: Nuestras Instalaciones */
+.instalaciones-section {
+padding: 50px 20px;
+background-color: #f9f9f9;
+text-align: center;
+}
+
+.instalaciones-content {
+max-width: 1200px; 
+margin: 0 auto;
+}
+
+.instalaciones-section h2 {
+font-size: 36px;
+color: #333;
+margin-bottom: 40px; 
+}
+
+.gallery {
+display: flex;
+flex-wrap: wrap;
+gap: 20px; /* Espacio entre las imágenes */
+justify-content: center;
+}
+
+.gallery img {
+width: calc(50% - 20px); /* Ancho de cada imagen */
+height: 300px; /* Altura fija de las imágenes */
+object-fit: cover; /* Ajusta la imagen sin distorsionar */
+border-radius: 20px;
+
+}
+
+.ubicacion-btn {
+padding: 15px 30px;
+background-color: #F5B700; /* Mismo color amarillo que el trapecio */
+color: #FFF;
+font-size: 16px;
+border: none;
+cursor: pointer;
+border-radius: 25px; 
+text-transform: uppercase;
+font-weight: bold;
+margin-top: 30px;
+}
+
+.ubicacion-btn:hover {
+background-color: #FFF; 
+color: #F5B700; 
+}
+
+/* Nueva sección */
+.cta-section {
+padding: 100px 20px;
+background-image: url('../imagenes/glc.webp');
+background-size: cover;
+background-position: center;
+text-align: center;
+position: relative;
+}
+
+.cta-section::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background-color: rgba(0, 0, 0, 0.5); /* Oscurecer con transparencia */
+z-index: 1;
+}
+
+.cta-content {
+position: relative;
+z-index: 2;
+color: #fff;
+}
+
+.cta-section h2 {
+font-size: 48px;
+margin-bottom: 20px;
+}
+
+.cta-section p {
+font-size: 24px;
+margin-bottom: 40px;
+}
+
+.cta-btn {
+padding: 15px 30px;
+background-color: #F5B700; /* Mismo color amarillo que el trapecio */
+color: #FFF;
+font-size: 18px;
+border: none;
+cursor: pointer;
+border-radius: 25px; /* Botón redondeado */
+text-transform: uppercase;
+font-weight: bold;
+}
+
+.cta-btn:hover {
+background-color: #FFF; /* Fondo blanco al hacer hover */
+color: #F5B700; /* Texto amarillo al hacer hover */
+}
+
+
+/*CSS Conocenos*/
+.banner1 {
+  display: flex;
+  align-items: center;
+  padding: 50px;
+  font-size: 2rem;
+  position: relative;
+  border-radius: 0px;
+}
+
+
+
+.yellow-stripe {
+  position: absolute;
+  top: 111px; 
+  left: 20px;
+  width: calc(100% - 40px); 
+  height: 65%; 
+  background-color: #F5B700;
+  z-index: -1;
+  border-radius: 10px;
+}
+
+.text-container {
+  flex: 1;
+  max-width: 50%;
+  text-align: left;
+  z-index: 1;
+  font-size: 2rem;
+
+}
+
+.text-container h1{
+  font-size: 2rem;
+  font-family: 'Roboto Condensed', sans-serif;
+}
+
+
+.text-container p {
+  font-family: 'Roboto Condensed', sans-serif;
+  font-size: 1.2rem;
+  color: #333;
+}
+.highlight {
+  font-family: 'Roboto Condensed', sans-serif;
+  color: cornflowerblue;
+  font-size: 3rem;
+}
+
+
+.about-us-image {
+  width: 120%;
+ 
+  margin-left: -30px; 
+  border-radius: 0px;
+  z-index: 1;
+  border-radius: 20px;
+}
+
+.parallax1 {
+  background-image: url('./imagenes/parallax-glcconstruccion.webp'); /* Pon aquí la URL de tu imagen */
+  height: 500px; /* Ajusta la altura del contenedor */
+  background-attachment: fixed; /* Este es el truco para hacer el efecto parallax */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 1000px; /* Ajusta la altura del contenedor */
+  background-attachment: fixed; /* Este es el truco para hacer el efecto parallax */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+
+.parallax1 {
+  height: 1000px; /* Ajusta la altura del contenedor */
+  background-attachment: fixed; /* Este es el truco para hacer el efecto parallax */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  }
+  
+
+
+.button-container-conocenos i{
+  font-size: 28px;
+}
+
+.full-width-image {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  height: 300px; 
+  margin: 20px 0;
+  border-top: 5px solid #333;
+  border-bottom: 5px solid #333;
+}
+
+.full-width-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.5); 
+}
+
+.full-width-image::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(0,0,0,0.7), transparent 70%);
+  pointer-events: none
+}
+.hero {
+  position: relative;
+  background-image: url('/imagenes/conocenos-glc-construccion.webp');
+  background-size: cover;
+  background-position: center;
+  height: 400px; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFF;
+  text-align: center;
+  flex-direction: column;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 128, 0.7); /* Filtro azul marino con transparencia */
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding-top: 150px; 
+  font-size: 0.7rem;
+  font-family: 'Roboto Condensed', sans-serif;
+  
+}
+
+.hero-content h2 {
+  font-family: 'Roboto Condensed', sans-serif;
+  font-size: 24px;
+  margin: 0 0 10px; 
+  color: #b0c4de; 
+  text-align: center;
+
+}
+
+.hero-content h1 {
+  font-family: 'Secular One', sans-serif;
+  font-size: 48px;
+  margin: 0;
+}
+
+
+  .buttons-conocenos {
+      display: flex;
+      justify-content: space-evenly; 
+      margin: 20px 50px; 
+      margin-top: 60px;
+      
+  }
+  .button-container-conocenos {
+      font-family: 'Secular One', sans-serif;
+      padding: 10px 40px;
+      text-align: center;
+      position: relative;
+      flex: 1;
+      max-width: 200px; 
+  }
+
+  .vision-mision-text {
+    font-family: 'Secular One', sans-serif; 
+    color: black; 
+}
+
+  .button-container-conocenos span {
+      display: block;
+      font-size: 20px;  
+      cursor: pointer;
+      padding: 10px 20px;
+      border: none;
+      background: none;
+      transition: color 0.3s;
+   
+  }
+  .button-container-conocenos div {
+      height: 4px; 
+      width: 85%; 
+      background-color: black;
+      position: absolute;
+      bottom: -10px;
+      left: 10px;
+
+      
+      transition: background-color 0.3s, height 0.3s, width 0.3s;
+  }
+  .button-container-conocenos.selected span {
+      color: orange;
+  }
+  .button-container-conocenos.selected div {
+      background-color: orange;
+      height: 6px; 
+      width: 100%; 
+      left: -5%;
+  }
+  .content-conocenos {
+      display: flex;
+      align-items: center;
+      font-size: 1.2rem;
+      font-family: 'roboto condensed', sans-serif;
+      justify-content: center;
+      text-align: justify;
+      margin: 20px 100px; 
+      gap: 20px;
+      padding: 20px; 
+      box-sizing: border-box;
+
+  }
+  
+  .content-conocenos 
+  img { max-width: 300px;
+     height: auto;
+      border-radius: 00px;
+     margin-bottom: 20px;
+      transition: transform 0.3s, box-shadow 0.3s;
+      } 
+     .content-conocenos img:hover { transform: scale(1.05);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+     }
+
+
+      /* VALORES CNC */
+    .cards-container-valorescnc{
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    .card-wrap-valorescnc{
+      width: 300px;
+      background: #fff;
+      border-radius: 20px;
+      border: 5px solid #fff;
+      overflow: hidden;
+      color: var(--color-text);
+      box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px,
+                  rgba(0, 0, 0, 0.23) 0px 6px 6px;
+      cursor: pointer;
+      transition: all .2s ease-in-out;
+    }
+    .card-wrap-valorescnc:hover{
+      transform: scale(1.1);
+    }
+    .card-header-valorescnc{
+      height: 200px;
+      width: 100%;
+      background: linear-gradient(to bottom, #1EE0EE, #113099); /* Degradado de azul claro a azul oscuro */        color: black;
+
+     /* border-radius:100% 0% 100% 0% / 0% 50% 50% 100%;*/
+      display: grid;
+      place-items: center;
+    }
+    
+    .card-header-valorescnc i{
+      color: #fff;
+      font-size: 72px;
+    }
+    .card-content-valorescnc{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 60%;
+      margin: 0 auto;
+    }
+    .card-title-valorescnc{
+      text-align: center;
+      text-transform: uppercase;
+      font-size: 20px;
+      margin-top: 10px;
+      margin-bottom: 20px;
+      font-family: 'Secular One', sans-serif;
+      
+    }
+    .card-text-valorescnc{
+      text-align: left;
+      font-size: 15px;
+      margin-bottom: 20px;
+
+      font-family: 'Roboto Condensed', sans-serif;
+    }
+   
+    /* Galeria CONOCENOS */
+
+/* Contenedor de la galería */
+.gallery-container { 
+    /*padding: 20px;*/
+    margin-top: 50px;
+  }
+
+  /* Cada imagen de la galería */
+  .gallery-item img {
+    width: 100%; /* La imagen ocupa todo el ancho del contenedor */
+    height: auto; /* Mantiene la relación de aspecto */
+    object-fit: cover; /* Asegura que la imagen se ajuste sin deformarse */
+    border-radius: 20px;
+  }
+
+  /* Diferentes tamaños para las imágenes */
+  .gallery-item:nth-child(3) img {
+    grid-column: span 2; /* Esta imagen ocupa 2 columnas */
+    grid-row: span 2; /* Y 2 filas */
+  }
+  .gallery-item:nth-child(5) img {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+  .gallery-item:nth-child(7) img {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+  .gallery-item:nth-child(8) img {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+
+    .overlay-conocenos {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.8);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      visibility: hidden;
+      opacity: 0;
+      transition: visibility 0s, opacity 0.3s;
+    }
+
+    .overlay-conocenos img {
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 10px;
+    }
+
+    .overlay-conocenos.visible {
+      visibility: visible;
+      opacity: 1;
+    }
+
+.hero-content {
+    padding: 20px;
+    text-align: left; 
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 1300px;
+    margin-left: 20px;
+    z-index: 1; 
+    border-radius: 10px;
+    position: relative; 
+    display: flex;
+    flex-direction: column;
+}
+
+
+.hero-content h1 {
+    font-size: 89px;
+    margin-bottom: 10px;
+    font-family: 'Secular One', sans-serif;
+}
+
+
+/*CSS Servicios*/
+.imagenBanner{
+  margin: 0px;
+  padding: 0px !important;
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  object-position: right;
+  
+}
+@media (max-width: 768px) {
+
+h1 {
+font-size: 1rem;
+}
+
+.imagenBanner{
+width: 100%;
+height: 200px;
+object-fit: cover;
+object-position: right;
+padding: 0px !important;
+}
+}
+
+.image-container {
+margin-top: 40px;
+width: 80%;
+height: 350px; /* Altura de las imágenes */
+
+}
+.image-container img {
+position: absolute;
+width: 50%; /* Ancho de las imágenes */
+height:350px; /* Que ocupen toda la altura */
+z-index: -2; /* Coloca las imágenes detrás del cuadro */
+border-radius: 20px;
+}
+.image1 {
+left: 0;
+width:200px;
+margin-left: 10rem;
+border-radius: 20px;
+}
+.image2 {
+z-index: -1;
+width:200px;
+border-radius: 20px;
+}    
+
+
+/* Opcional: Estilo para pantallas pequeñas */
+@media (max-width: 600px) {
+.cuadro-naranja {
+margin: 50px;
+margin-top: -22rem;
+margin-right: -20px;
+z-index: 1;
+width:350px; /* Ajuste de ancho para pantallas pequeñas */
+font-size: 1rem; /* Ajuste de fuente para pantallas pequeñas */
+padding: 15px; /* Ajuste de padding */
+border-radius: 20px;
+}
+
+}
+
+@media (max-width: 1920px) {
+.cuadro-naranja {
+margin-top: 5rem;
+z-index: 1;
+width:100%;
+font-size: 2rem; /* Ajuste de fuente para pantallas pequeñas */
+width: 800px;
+border-radius: 20px;
+}
+
+.image-container img {
+width: 100%; /* Ancho de las imágenes */
+height:auto; /* Que ocupen toda la altura */
+z-index: -2; /* Coloca las imágenes detrás del cuadro */
+border-radius: 20px;
+}
+.image1 {
+left: 0;
+width:200px;
+margin-left: 10rem;
+border-radius: 20px;
+}
+}
+
+.bg-brown {
+background: #FFA500;
+}
+
+/*foto fondo*/  
+
+
+.parallax {
+height: 1000px; /* Ajusta la altura del contenedor */
+background-attachment: fixed; /* Este es el truco para hacer el efecto parallax */
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+.section1 {
+background: url('/imagenes/laser.jpg');
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background-color: #FFF; /* Color de fondo blanco */
+  color: #F5B700; /* Color del texto amarillo */
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  border-radius: 25px;
+}
+
+.btn:hover {
+  background-color: #F5B700; /* Fondo amarillo al hacer hover */
+  color: #FFF; /* Texto blanco al hacer hover */
+}
+
+
+.text-white {
+color: white;
+}
+.card {
+background: #f8f9fa;
+border: none;
+text-align: center;
+height: 300px;
+border-radius: 20px;
+
+}
+.card h4 {
+color: #000;
+border-radius: 20px;
+}
+
+.card p{
+color: #000;
+text-align: start;
+border-radius: 20px;
+}
+
+.card a {
+background: #FFA500;
+color: white;
+padding: 5px 20px;
+text-decoration: none;
+width: 150px;  
+display: flex; /* Permite usar align-items */
+align-items: center; /* Centra verticalmente el texto dentro del botón */
+justify-content: center; /* Centra horizontalmente el texto */
+margin: 0 auto; /* Centra el botón dentro de la tarjeta */
+border-radius: 20px; /* Opcional: bordes redondeados */
+}
+
+
+hr{
+border: 1px solid #ffff;  
+}
+
+  
+
+
+/* EXPERIENCIA -- Diego */
+.hero-experiencia {
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.content-experiencia {
+  display: flex;
+  flex-direction: column;
+  margin: 20px auto;
+  gap: 20px;
+  padding: 20px; 
+  box-sizing: border-box;
+}
+
+.hero-experiencia h1 {
+  font-size: 2.5rem;
+  color: #000000;
+  background-image: url(../imagenes/5\exp.jpg);
+  text-align: center;
+}
+
+.hero-experiencia p {
+  font-size: 1.2rem;
+  color: #FFFFFF;
+  text-align: left; 
+  margin: 0 auto; 
+  max-width: 1300px; 
+}
+
+.titulo, .titulo2, .titulo3 {
+  font-size: 2.0rem;
+  color: #ffffff;
+  text-align: center; 
+  background-color: #5EA5D8;
+  padding: 10px;
+  margin: 10 auto; 
+  border-radius: 20px;
+}
+
+.image-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 20px;
+}
+
+/* Efecto de zoom al pasar el cursor */
+.image-wrapper:hover img {
+  transform: scale(1.1);
+  box-shadow: 0 10px 16px rgba(0, 0, 0, 0.2);
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 20px;
+}
+
+.text-overlay {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.249);
+  color: #fff;
+  padding: 0.6rem;
+}
+
+.text-overlay h3 {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.text-overlay p {
+  font-size: 0.9rem;
+  margin: 0.2rem 0 0;
+}
+
+@media (min-width: 768px) {
+  .hero-experiencia h1 {
+    font-size: 3rem;
+  }
+
+  .text-overlay h3 {
+    font-size: 1.5rem;
+  }
+
+  .text-overlay p {
+    font-size: 1rem;
+    }
+}
+
+/* Responsivo para celular */
+@media (max-width: 4000px) {
+  .top-images {
+    gap: 5px;
+  }
+
+  .image-wrapper img {
+    border-radius: 20px;
+  }
+    
+  .text-overlay {
+    bottom: 0;
+    right: 0;
+    border-radius: 0px;
+  }
+  
+  .bottom-image {
+    margin-top: 10px;
+  }
+}

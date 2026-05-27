@@ -1,0 +1,534 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    font-family: 'Roboto Condensed', sans-serif;
+    position: relative;
+    overflow-x: hidden; /* Evita el scroll horizontal */
+
+        .custom-container {
+            width: 70%;
+            margin: auto;
+            
+        }
+
+        
+    }
+
+    /*Navbar trannsparente*/
+    .navbar {
+        transition: background-color 0.3s ease;
+    
+      }
+  
+      .navbar-scrolled {
+        background: rgb(21,122,201);
+        background: linear-gradient(90deg, rgba(21,122,201,1) 14%, rgba(95,167,218,1) 48%, rgba(94,165,217,1) 87%);
+        
+      }
+
+      .logo {
+        width: 10rem;
+        height: auto;
+ 
+       }
+       /* Estilos para el dropdown-item */
+    .dropdown-item {
+        padding: 8px 16px;
+        text-decoration: none; /* Asegurarse de que no haya subrayado */
+        color: #333; /* El color por defecto */
+        position: relative; /* Necesario para la línea en la parte inferior */
+    }
+    
+    /* Estilo para el hover */
+    .dropdown-item:hover {
+        color: #F5B700; /* Cambiar color cuando pasa el mouse */
+    }
+    
+    .dropdown-item:hover::after {
+        content: ""; /* Esto es necesario para crear la línea */
+        position: absolute;
+        bottom: 0; /* Poner la línea en la parte inferior */
+        left: 0;
+        width: 100%; /* Hacer que la línea ocupe todo el ancho del item */
+        height: 2px; /* Altura de la línea */
+        background-color: #F5B700; /* Color de la línea */
+    }
+    
+        /* Asegúrate de que tu clase tenga mayor especificidad */
+    .navbar .nav-item.titulo-menu .nav-link {
+        font-size: 1.3rem;
+        color: #333;
+    }
+    
+    .navbar .nav-item.titulo-menu .nav-link:hover {
+        color: #F5B700; /* El color que desees */
+    }
+    
+    @media (max-width: 991px) {
+        .navbar-nav {
+          justify-content: flex-end;
+        }
+      }
+      
+    
+
+
+
+    /*CSS Inicio*/
+    /*foto fondo*/  
+    #para4{
+        background-image: url(laser.jpg);
+    }
+
+    .parallax {
+        background-image: url('tu-imagen.jpg'); /* Pon aquí la URL de tu imagen */
+        height: 500px; /* Ajusta la altura del contenedor */
+        background-attachment: fixed; /* Este es el truco para hacer el efecto parallax */
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+
+      
+      /* Estilos para el banner */
+  
+  .banner {
+    position: relative;
+    width: 100%;
+    height: 500px; /* Altura total del banner */
+    object-fit: cover;
+    margin-top: 120px;
+    top: 0;
+    left: 0;
+    z-index: -1;
+  }
+
+  /* Trapecio arriba a la derecha */
+.trapecio-gris {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 10% 100%);
+    background-color: cornflowerblue; /* Color gris */
+    width: 100rem; /* Ancho del trapecio */
+    height: 430px; /* Altura ajustada */
+    position: absolute;
+    top: 0px; /* Distancia desde la parte superior (debajo de la imagen del banner) */
+    right:0; /* Alineado a la derecha */
+    left: 850px;
+    z-index: -1; /* Asegura que esté debajo del navbar */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Sombra suave */
+}
+
+  
+  .trapecio {
+    background-color: #F5B700; /* Color del trapecio */
+    clip-path: polygon(0 0, 80% 0, 100% 100%, 0 100%);
+    
+    width: 50rem; /* Ancho del trapecio */
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 100px;
+    box-sizing: border-box;
+    z-index: 2;
+    position: relative;
+    padding-left: 25px; /* Ajusta el espacio a la izquierda */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Sombra suave */
+  }
+  
+  .trapecio h1 h2 h3 {
+    font-size: 2.5rem;
+    color: #FFF; /* Color blanco para el título */
+    font-weight: bold; /* Negritas para el título */
+    color: #FFF;
+  }
+  
+  .trapecio p {
+    margin: 10px 0 0;
+    font-size: 1rem;
+    color: #FFF; /* Color blanco para el párrafo */
+    font-weight: normal; /* Título en estilo normal */
+  }
+  
+  .trapecio .contact-btn {
+   
+    display: block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #FFF; /* Color de fondo blanco */
+    color: #F5B700; /* Color del texto amarillo */
+    font-size: 1.5rem;
+    border: none;
+    width: 200px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    border-radius: 25px;
+    z-index: 10;
+  }
+  
+  .trapecio .contact-btn:hover {
+    background-color: #F5B700; /* Fondo amarillo al hacer hover */
+    color: #FFF; /* Texto blanco al hacer hover */
+  }
+  
+  .image-container {
+    position: absolute;
+    top: 20px; /* Deja un espacio de 2 cm arriba */
+    bottom: 20px; /* Deja un espacio de 2 cm abajo */
+    right: 4cm; /* Deja un espacio de 4 cm a la derecha */
+    left: 250px;
+    width: calc(100% - 150px - 4cm); /* Ajusta el ancho restante de la imagen */
+    background-image: url('glc.webp'); /* Cambia a tu imagen */
+    background-size: cover;
+    background-position: center 70%;
+    z-index: 0; /* Asegura que esté detrás del trapecio */
+    transition: box-shadow 0.3s ease; /* Transición suave */
+  }
+  
+  .image-container::before {
+    content: '';
+    position: absolute;
+    top: -5px; /* Ajusta la posición vertical */
+    right: -10px; /* Ajusta la posición horizontal */
+    width: calc(20% + 10px); /* Ancho del borde horizontal */
+    height: 10px; /* Altura del borde horizontal */
+    background-color: #F5B700; /* Color amarillo */
+    z-index: 2; /* Asegura que esté encima de la imagen */
+  }
+  
+  .image-container::after {
+    content: '';
+    position: absolute;
+    top: 0; /* Ajusta la posición vertical */
+    right: -10px; /* Ajusta la posición horizontal */
+    width: 10px; /* Ancho del borde vertical */
+    height: calc(30%); /* Altura del borde vertical */
+    background-color: #F5B700; /* Color amarillo */
+    z-index: 2; /* Asegura que esté encima de la imagen */
+  }
+  
+  .image-container:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Sombra al pasar el cursor */
+  }
+  
+  .franja-inicio {
+    background-color: #F66C28; /* Color de la franja */
+    padding: 50px;
+    text-align: center;
+    color: #FFF; /* Color del texto */
+    font-weight: bold;
+    font-size: 3rem;
+    flex-shrink: 0;
+    margin-top: 40px;
+  }
+  
+  /*Franja celular*/
+  .franja-celular {
+    background-color: #F5B700; /* Color de la franja */
+    padding: 50px;
+    text-align: start;
+    color: #FFF; /* Color del texto */
+    font-weight: bold;
+    font-size: 3rem;
+    flex-shrink: 0;
+    height: 500px;
+  }
+  .franja-celular .contact-btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #FFF; /* Color de fondo blanco */
+    color: #F5B700; /* Color del texto amarillo */
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    border-radius: 25px;
+  }
+  
+  .franja-celular .contact-btn:hover {
+    background-color: #F5B700; /* Fondo amarillo al hacer hover */
+    color: #FFF; /* Texto blanco al hacer hover */
+  }
+
+  /* Nueva sección: ¿Por qué elegirnos? */
+.features-section {
+    background-color: rgba(245, 183, 0, 0.2); /* Color amarillo claro medio transparente */
+    padding: 50px 20px;
+    border-radius: 0px; /* Bordes redondeados */
+    text-align: center;
+    margin: 40px auto; /* Centramos la sección horizontalmente */
+    max-width: 1200px; /* Ancho máximo para que no se extienda demasiado en pantallas grandes */
+}
+
+.features-section h2 {
+    font-size: 36px;
+    color: #333;
+    margin-bottom: 20px; /* Espacio debajo del título */
+}
+
+.company-description {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 30px; /* Espacio debajo del párrafo */
+    text-align: start;
+}
+
+.features-container {
+    display: flex;
+    justify-content: space-around; /* Espacio uniforme entre elementos */
+    flex-wrap: wrap; /* Permite que los elementos se ajusten en pantallas pequeñas */
+    gap: 20px;
+}
+
+.feature-card {
+    background-color: rgba(245, 183, 0, 0.5); /* Color amarillo claro medio transparente */
+    border-radius: 0px; /* Bordes redondeados */
+    padding: 20px;
+    width: 300px; /* Ancho de cada card */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    
+}
+
+.feature-icon {
+    margin-bottom: 15px;
+    z-index: -1;
+}
+
+.feature-card h3 {
+    font-size: 24px;
+    color: #333;
+    margin: 10px 0; /* Espacio alrededor del título */
+}
+
+.feature-card p {
+    font-size: 16px;
+    color: #333;
+    text-align: start;
+}
+
+/* Nueva sección: Nuestros Servicios */
+.services-section {
+    padding-top:20px;
+    background-color: #fff; /* Fondo blanco */
+    text-align: center;
+}
+
+.services-content{
+    margin: 0 auto; /* Centrar la sección horizontalmente */
+}
+
+.services-section h2 {
+    font-size: 36px;
+    color: #333;
+    margin-bottom: 40px; /* Espacio debajo del título */
+    margin-top: 40px;
+}
+
+.service-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 0;
+    /* border-bottom: 1px solid #e0e0e0; Línea de separación */
+}
+
+.service-item:last-child {
+    border-bottom: none; /* Quita la línea del último elemento */
+}
+
+.img-derecha{
+    border-top-right-radius: 20px; 
+    border-bottom-right-radius: 20px;
+}
+
+.img-izquierda{
+    border-top-left-radius: 20px; 
+    border-bottom-left-radius: 20px;
+}
+.service-item img {
+    width: 50%; /* Ancho fijo de la imagen */
+    height: 250px; /* Altura fija de la imagen */
+    object-fit: cover; /* Ajusta la imagen sin distorsionar */
+    margin-left: -20px;
+    
+}
+
+.service-content {
+    width: 50%; /* Ancho del contenido */
+    text-align: left;
+    padding-left: 20px;
+}
+
+
+.service-content h3 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.service-content p {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.service-content .contact-btn {
+    padding: 10px 20px;
+    background-color: #F5B700; 
+    color: #FFF;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    border-radius: 25px; 
+    font-weight: bold;
+}
+
+.service-content .contact-btn:hover {
+    background-color: #FFF; 
+    color: #F5B700;
+}
+
+
+/* Nueva sección: Nuestras Instalaciones */
+.instalaciones-section {
+    padding: 50px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.instalaciones-content {
+    max-width: 1200px; 
+    margin: 0 auto;
+}
+
+.instalaciones-section h2 {
+    font-size: 36px;
+    color: #333;
+    margin-bottom: 40px; 
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; /* Espacio entre las imágenes */
+    justify-content: center;
+}
+
+.gallery img {
+    width: calc(50% - 20px); /* Ancho de cada imagen */
+    height: 300px; /* Altura fija de las imágenes */
+    object-fit: cover; /* Ajusta la imagen sin distorsionar */
+    border-radius: 10px;
+}
+
+.ubicacion-btn {
+    padding: 15px 30px;
+    background-color: #F5B700; /* Mismo color amarillo que el trapecio */
+    color: #FFF;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 25px; 
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.ubicacion-btn:hover {
+    background-color: #FFF; 
+    color: #F5B700; 
+}
+
+/* Nueva sección */
+.cta-section {
+    padding: 100px 20px;
+    background-image: url('glc.webp');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    position: relative;
+}
+
+.cta-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Oscurecer con transparencia */
+    z-index: 1;
+}
+
+.cta-content {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+}
+
+.cta-section h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.cta-section p {
+    font-size: 24px;
+    margin-bottom: 40px;
+}
+
+.cta-btn {
+    padding: 15px 30px;
+    background-color: #F5B700; /* Mismo color amarillo que el trapecio */
+    color: #FFF;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    border-radius: 25px; /* Botón redondeado */
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.cta-btn:hover {
+    background-color: #FFF; /* Fondo blanco al hacer hover */
+    color: #F5B700; /* Texto amarillo al hacer hover */
+}
+
+
+
+/*pie de pagina*/
+footer{
+    background: rgb(94,165,216);
+    bottom: 0;
+    width: 100%;
+    font-family: Roboto Condensed,serif;
+  }
+
+.logo-footer {
+max-width: 30rem;
+margin: 2px;
+padding-top: 30px;
+padding-bottom: 10px;
+          }
+
+
+.vertical{
+border-left: .5px solid #D9D9D9;
+height: 15rem;
+opacity: 80%
+    }
+
+@media screen and (max-width: 550px) {
+.vertical{
+    border-left: 0px solid #000;
+}
+.trapecio-gris{
+    display: none;
+}
+}

@@ -1,0 +1,186 @@
+    :root {
+        --azulclaro: #0074AB;
+        --azul: #004C78;
+        --azultenue: #eef4fd;
+        --grisclaro: #efefef;
+        --gris: #666666;
+    }
+
+    body, html{
+        height:100%;
+        margin:0;
+        font-family:'Lato', sans-serif;
+    }
+
+    p, li, label {
+        color: var(--gris);
+    }
+
+    h1 { 
+        font-size: 2rem;
+        font-weight: bold;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+        color: var(--gris);
+    }
+
+    h3 {
+        font-size: 1rem;
+    }
+
+    #tituloInicio {
+        font-size: 3rem;
+    }
+
+    #bannerInicio {
+        margin-top: 95px;
+        background-color: var(--azultenue);
+    }
+
+    #banner {
+        margin-top: 120px;
+    }
+
+a:link{color: var(--azulclaro);text-decoration:none}
+a:active{color: var(--azulclaro);text-decoration:none}
+a:visited{color: var(--azulclaro);text-decoration:none}
+
+.nav-link {
+  border-radius:5px;
+  background-color: #ffffff;
+}
+.nav-link:hover{
+  background-color: #efefef;  
+}
+
+#menu a{color:#004C78;}
+#menu a:hover{color:rgb(20, 49, 83);}
+.fondoazul{background-color:#0074ab;}
+.parallax{height:50%;width:100%;background-attachment:fixed;background-position:center;background-repeat:no-repeat;background-size:cover;overflow:hidden;}
+#para{background-image:url("../imagenes/movil1-softwareparaconsultoriosclinicasyhospitales-ghaclinic.jpg");}
+#para2{background-image:url("../imagenes/celular2-softwareparaconsultoriosclinicasyhospitales-ghaclinic.jpg");}
+#para3{background-image:url("../imagenes/softwareexpedienteclinico2-ghaclinic.jpg");}
+#para4{background-image:url("../imagenes/softwareexpedienteclinico3-ghaclinic.jpg");}
+
+.bg-azul{
+    background-color:#004C78;
+}
+
+.text-azul{color:#004C78;}
+
+.bg-gris{background-color:#efefef;}
+
+
+    #botonWhatsApp {
+        position:fixed; 
+        z-index: 1000; 
+        bottom: 20px; 
+        right:15px;
+    }
+
+
+/*pie de pagina*/
+
+.piedepagina {
+  /*background-color: <?=$fondopiedepagina?>; */
+  background-image: linear-gradient(to top,  #000000 0%, #004C78 100%);
+  padding-top:50px; 
+  padding-bottom: 50px;
+}
+
+.piedepagina h3 {
+  font-size: 1.2em;
+  padding: 0px;
+  margin: 0px;
+  color: var(--azulclaro);
+  font-weight: bold;
+  
+}
+
+.titulo-footer{
+    color: var(--grisclaro);
+}
+    .iconoredes {
+        cursor: pointer; 
+        font-size: 30px; 
+        padding-right: 10px; 
+        color: #FFF;
+    }
+
+.icono-menu {
+}
+
+.iconos-plataformas {
+  opacity: 0.5;
+}
+
+.instalaciones {
+  width: 100%;
+}
+
+/* Inicio */
+
+    .botonPrimario {
+            background-color: var(--azulclaro);
+            color: white;
+        }
+
+    .botonPrimario:hover {
+        background-color: var(--azul);
+        color: white;
+    } 
+    
+    
+    .botonSecundario {
+        background-color: white;
+        border-color: #cccccc;
+        color: var(--azul);
+    }
+
+    .botonSecundario:hover {
+        background-color: white;
+        border-color: #cccccc;
+        color: var(--azulclaro);
+    }  
+
+.lista1{
+    color: var(--azulclaro);
+}
+
+
+@media only screen and (max-width:768px){
+    #logo{
+        width: 200px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    h2 {
+        font-size: 1.2rem;
+    }
+
+    h3 {
+        font-size: 1rem;
+    }
+
+    
+    #tituloInicio {
+        font-size: 1.5rem;
+    }
+
+    #bannerInicio {
+        margin-top: 90px;
+    }
+
+    #banner {
+        margin-top: 90px;
+    }
+
+} 
+
+
+    

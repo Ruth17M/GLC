@@ -1,0 +1,612 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Secular+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.justSpace {
+    margin-bottom: 100px;
+}
+
+.titleServices {
+    font-family: "Secular One", serif;
+}
+
+.textServices {
+    font-family: "Roboto Condensed", serif;
+    text-align: left;
+}
+
+/* Fuente personalizada */
+.secular-one-regular {
+    font-family: "Secular One", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.roboto-condensed {
+    font-family: "Roboto Condensed", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+/* Reset de márgenes y rellenos */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+    padding-top: 20px;
+}
+
+/* corte PLASMA */
+.mainImgPlasma {
+    position: relative;
+    width: 100%; /* Asegura que la imagen ocupe el ancho completo de la pantalla */
+    height: 1000px;
+    background: url('../imagenes/CortePlasma0.png') no-repeat center center;
+    background-size: cover;
+    margin-bottom: 0%;
+   /*clip-path: polygon(0 0%, 100% 0%, 100% 100%, 0% 80%);*/
+}
+
+.mainImgPlasma::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgb(28, 195, 192), rgba(0, 0, 255, 0));
+    opacity: 0;
+    pointer-events: none;
+    animation: fadeIn 2s ease-in-out forwards;
+}
+.mainImgPaileria {
+    position: relative; /* Necesario para que el pseudoelemento ::before funcione */
+    width: 100%;
+    height: 800px; /* Ajusta la altura */
+    background: url('../imagenes/mainPaileria.webp') no-repeat center center; 
+    background-size: cover;
+    margin-bottom: 0%; /* Agrega espacio debajo del primer div */
+}
+
+.mainImgPaileria::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgb(37, 151, 244), rgba(0, 0, 255, 0));
+    opacity: 0; /* Empieza completamente invisible */
+    pointer-events: none; /* Evita que el degradado bloquee interacciones */
+    animation: fadeIn 2s ease-in-out forwards; /* Aplica la animación */
+}
+.mainImgRolado {
+    position: relative; /* Necesario para que el pseudoelemento ::before funcione */
+    width: 100%;
+    height: 800px; /* Ajusta la altura */
+    background: url('../banner-glc.webp') no-repeat center center; 
+    background-size: cover;
+    margin-bottom: 0%; /* Agrega espacio debajo del primer div */
+}
+
+/* Degradado encima de la imagen con animación */
+.mainImgRolado::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, blue, rgba(0, 0, 255, 0));
+    opacity: 0; /* Empieza completamente invisible */
+    pointer-events: none; /* Evita que el degradado bloquee interacciones */
+    animation: fadeIn 2s ease-in-out forwards; /* Aplica la animación */
+}
+
+
+
+
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 0.8;
+    }
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateX(-70%);
+        transform: translateY(-50%);
+    }
+    100% {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
+
+.textOverlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    color: white;
+    font-size: 6vw;
+    text-align: center;
+    font-family: "Secular One", serif;
+    font-weight: 400;
+    animation: fadeInUp 2s ease-out forwards;
+}
+
+.textOverlay p {
+    font-size: 4vw;
+    line-height: 1.5;
+    color: white;
+    font-family: "Secular One", serif;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.tituloPlasma {
+    font-family: "Secular One", serif;
+    font-size: 1.7em;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+    margin-top: 25px;
+    margin-bottom: 100px;
+}
+
+
+
+
+/* Estilos para las cards */
+.cardsContainerServ {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 100px;
+    margin-bottom: 150px;
+    margin-top: 20%;
+}
+
+.cardsContainerServ .cardServ {
+    flex: 1 1 300px;
+    max-width: 400px;
+    height: 500px;
+    background-color: #e5e5e5;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5);
+    transition: 0.5s;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.cardsContainerServ .cardServ .circleCard {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+    clip-path: circle(180px at center 0);
+    text-align: center;
+}
+
+.cardsContainerServ .cardServ .circleCard img {
+    width: 150px;
+    height: 150px;
+    margin: 10px;
+    transition: transform 0.3s ease;
+}
+
+.cardsContainerServ .cardServ .contentCard {
+    position: relative;
+    bottom: 40px;
+    padding: 20px;
+    text-align: center;
+}
+
+.cardsContainerServ .cardServ .contentCard h2 {
+    color: #2b2b2b;
+    font-size: 2.5em;
+    margin: 10px 0;
+}
+
+.cardsContainerServ .cardServ .contentCard p,
+.cardsContainerServ .cardServ .contentCard ul {
+    color: #2b2b2b;
+    font-size: 15px;
+    margin: 15px 0;
+}
+
+.cardsContainerServ .cardServ:nth-child(1) .circleCard {
+    background: #f79f1f;
+}
+
+.cardsContainerServ .cardServ:nth-child(2) .circleCard {
+    background: #1a17aafc;
+}
+
+.cardsContainerServ .cardServ:nth-child(3) .circleCard {
+    background: #ed4c67;
+}
+
+.cardsContainerServ:hover .cardServ {
+    filter: blur(15px);
+    transform: scale(0.9);
+    opacity: 0.7;
+}
+
+.cardsContainerServ .cardServ:hover {
+    filter: blur(0px);
+    transform: scale(1.1);
+    opacity: 1;
+}
+
+@media (max-width: 768px) {
+    .cardsContainerServ {
+        gap: 20px;
+        margin-bottom: 50px;
+    }
+
+    .cardsContainerServ .cardServ {
+        flex: 1 1 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 0 20px;
+        padding-bottom: 20px;
+    }
+
+    .cardsContainerServ .cardServ .circleCard {
+        clip-path: circle(120px at center 0);
+    }
+
+    .cardsContainerServ .cardServ .circleCard img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .cardsContainerServ .cardServ .contentCard h2 {
+        font-size: 1.8em;
+    }
+
+    .cardsContainerServ .cardServ .contentCard p,
+    .cardsContainerServ .cardServ .contentCard ul {
+        font-size: 14px;
+    }
+}
+
+/* Estilos para el video */
+/* Contenedor principal del video y texto */
+.contVideoServ {
+    margin-top: 150px;
+    display: flex;
+    flex-direction: row; /* Por defecto, el video y el texto están en fila */
+    align-items: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px;
+    background: linear-gradient(135deg, #f9f9f9, #e0e0e0);
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilos para el video */
+.videoPlasma {
+    width: 50%; /* El video ocupa la mitad del contenedor */
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+    pointer-events: none;
+    transition: transform 0.3s ease;
+}
+
+.videoPlasma:hover {
+    transform: scale(2);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Estilos para el texto explicativo */
+.textoExplicativo {
+    width: 50%; /* El texto ocupa la otra mitad del contenedor */
+}
+
+.textoExplicativo h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.textoExplicativo p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* Estilos para el botón de llamada a la acción (CTA) */
+.ctaButton {
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+    padding: 15px 30px;
+    font-size: 25px;
+    font-weight: bold;
+    font-family: secular-one, sans-serif;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    background: linear-gradient(135deg, #ffcc00, #ff6600);
+    border-radius: 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ctaButton:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.ctaButton:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Ajustes para pantallas grandes */
+@media (min-width: 1000px) {
+    .textoExplicativo h2 {
+        font-size: 32px;
+    }
+
+    .textoExplicativo p {
+        font-size: 20px;
+    }
+}
+
+@media (min-width: 1300px) {
+    .textoExplicativo h2 {
+        font-size: 40px;
+    }
+
+    .textoExplicativo p {
+        font-size: 25px;
+    }
+}
+
+/* Ajustes para pantallas pequeñas (menos de 768px) */
+@media (max-width: 768px) {
+    .contVideoServ {
+        flex-direction: column; /* Cambia la dirección a columna */
+        padding: 20px; /* Reduce el padding */
+    }
+
+    .videoPlasma {
+        width: 100%; /* El video ocupa todo el ancho */
+    }
+
+    .textoExplicativo {
+        width: 100%; /* El texto ocupa todo el ancho */
+        margin-top: 20px; /* Añade espacio entre el video y el texto */
+    }
+
+    .textoExplicativo h2 {
+        font-size: 24px; /* Mantén el tamaño del título */
+        text-align: center; /* Centra el título */
+    }
+
+    .textoExplicativo p {
+        font-size: 16px; /* Mantén el tamaño del texto */
+        text-align: center; /* Centra el texto */
+    }
+
+    .ctaButton {
+        font-size: 20px; /* Reduce el tamaño del botón */
+        padding: 10px 20px; /* Ajusta el padding del botón */
+    }
+}
+.justSpace {
+    width: 100vw;
+    height: 200px; /* Altura del separador */
+    background: linear-gradient(to right, #fd951e, #ffee35); /* Color de fondo */
+    clip-path: polygon(0% 0%, 100% 30%, 0% 100%, 0% 0%); /* Ángulo invertido */
+    margin-top: -1px; /* Asegura que no haya espacio entre el header y el separador */
+    position: relative;
+    z-index: 1; /* Asegura que esté por encima del contenido anterior */
+}
+
+/*-------------------MAIN--------------------------------*/
+section {
+    position: relative;
+    min-height: 100vh;
+    padding: 20px;
+    width: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; /* Evita que el fondo se desborde */
+    margin-top: 20%;
+}
+
+/* Fondo con forma de trapecio invertido */
+section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, 
+        #00ccff, #0099ff, #0066ff, #0033cc, #001a66, #000033);
+        clip-path: polygon(0 10%, 100% 0, 80% 90%, 20% 100%);
+
+    z-index: 1; /* Fondo detrás del contenido */
+}
+
+/* Contenedor principal */
+.servInf-01 {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 10px;
+    color: #22009c;
+    width: 100%;
+    max-width: 1200px;
+    z-index: 2; /* Contenido encima del fondo */
+}
+
+/* Contenedor del contenido */
+.servContainer {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* Contenedor de la imagen y el texto */
+.servContent {
+    position: relative;
+    width: 100%;
+    max-width: 1150px;
+    display: flex;
+    flex-direction: row; /* Diseño predeterminado para pantallas grandes */
+    align-items: center; /* Centra verticalmente la imagen y el texto */
+    gap: 60px;
+    z-index: 3; /* Asegura que esté encima del fondo */
+}
+
+/* Contenedor de la imagen */
+.servContent .servImgMain {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    overflow: hidden;
+}
+
+/* Imagen */
+.servContent .servImgMain img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+    z-index: 2;
+    transition: transform 0.3s ease;
+}
+
+/* Contenedor del texto */
+.servContent .textBoxServ {
+    position: relative;
+    z-index: 222;
+    background-color: rgba(255, 225, 255, 0.1);
+    backdrop-filter: blur(20px);
+    padding: 20px;
+    max-width: 500px; /* Ancho predeterminado para pantallas grandes */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    transform: translateX(-80px); /* Movemos el texto a la derecha */
+}
+
+
+/* Título del texto */
+.servContent .textBoxServ h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+    text-align: center;
+    text-shadow: 
+    0 0 5px #80d8ff,   /* Resplandor cercano */
+    0 0 10px #40c4ff,  /* Resplandor medio */
+    0 0 20px #00b0ff,  /* Resplandor más fuerte */
+    0 0 40px rgba(0, 176, 255, 0.8), /* Capa extra de brillo */
+    0 0 80px rgba(0, 176, 255, 0.6); /* Difuminado más amplio */
+}
+
+/* Párrafo del texto */
+.servContent .textBoxServ p {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    text-align: justify;
+    text-shadow: 
+    0 0 5px #80d8ff,   /* Resplandor cercano */
+    0 0 10px #40c4ff,  /* Resplandor medio */
+    0 0 20px #00b0ff,  /* Resplandor más fuerte */
+    0 0 40px rgba(0, 176, 255, 0.8), /* Capa extra de brillo */
+    0 0 80px rgba(0, 176, 255, 0.6); /* Difuminado más amplio */
+}
+
+/* Media Queries para pantallas medianas (970px o menos) */
+@media (max-width: 970px) {
+    .servContent {
+        flex-direction: column; /* Cambiamos a columna en pantallas medianas */
+        align-items: center;
+        gap: 20px; /* Espacio entre la imagen y el texto */
+    }
+
+    .servContent .textBoxServ {
+        max-width: 100%; /* Ancho completo en pantallas medianas */
+        transform: none; /* Eliminamos el desplazamiento */
+        margin-top: -100px; /* Superpone el texto en la parte inferior de la imagen */
+        background-color: rgba(255, 225, 255, 0.2); /* Fondo más visible */
+    }
+
+    .servContent .textBoxServ h2 {
+        font-size: 1.8em; /* Tamaño más pequeño para pantallas medianas */
+    }
+
+    .servContent .textBoxServ p {
+        font-size: 1em; /* Tamaño más pequeño para pantallas medianas */
+    }
+}
+
+/* Media Queries para pantallas pequeñas (móviles) */
+@media (max-width: 767px) {
+    .servContent .textBoxServ {
+        margin-top: -50px; /* Ajuste para pantallas más pequeñas */
+        padding: 15px; /* Reducimos el padding */
+    }
+
+    .servContent .textBoxServ h2 {
+        font-size: 1.5em; /* Tamaño más pequeño para móviles */
+    }
+
+    .servContent .textBoxServ p {
+        font-size: 0.9em; /* Tamaño más pequeño para móviles */
+    }
+}
+
+
+/*prueba servicios*/
+.mainImgPrueba {
+    position: relative;
+    width: 100%; /* Asegura que la imagen ocupe el ancho completo de la pantalla */
+    background: url('../banner-glc.webp') no-repeat center center;
+    background-size: cover;
+    margin-bottom: 0%;
+   
+}

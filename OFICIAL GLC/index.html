@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GLC | CONSTRUCTION COMPANY</title>
+    
+
+    <!--links css-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <!--links google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Secular+One&display=swap" rel="stylesheet">
+
+    <!--link bootstrap iconos-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!--icono pagina-->
+    <link rel="shortcut icon" href="imagenes/logo-glc.png" />
+
+    <!-- FancyBox -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css"/>
+    <!-- Hover -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover.css" integrity="sha512-Qg72y9f1a3aVc1FVnjq5YURLOOG8fDKQjMnhxYaZgBz4nIVjpVOBUtuMMMqkZPS1FlVrzzEBXq2sM6Qp1zen/Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!--Open Graph-->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="GLC | CONSTRUCTION COMPANY">
+    <meta property="og:description" content="En GLC, somos una empresa familiar." />
+    <meta property="og:image" content="imagenes/logo-glc.webp" />
+    <meta property="og:image:type" content="imagenes/webp" />
+    <meta property="og:image:width" content="800" />
+    <meta property="og:image:height" content="300" />
+    <meta property="og:image:alt" content="GLC" />
+    <meta property="og:url" content="https://glc1.com">
+    <meta property="og:site_name" content="GLC">
+    <meta property="og:locale" content="es_MX">
+
+    <!--Twitter Card-->
+    <meta name="twitter:card" content="summary">
+    <meta property="twitter:domain" content="glc1.com">
+    <meta property="twitter:url" content="https://glc1.com">
+    <meta name="twitter:title" content="GLC | CONSTRUCTION COMPANY">
+    <meta name="twitter:description" content="En GLC somos una empresa familiar.">
+    <meta name="twitter:image" content="imagenes/logo-glc.png">
+
+
+    <!--keywords-->
+    <meta name="keywords" content="GLC, empresa industrial, pailería, soldadura industrial, rolado de placas, servicios industriales, tecnología avanzada, soluciones industriales, innovación, sostenibilidad industrial, prensas hidráulicas, procesos automatizados, industria manufacturera, industria minera, industria de la construcción, servicios de pailería" />
+    <meta name="description" content="En GLC somos una empresa familiar" />
+    <meta name="robots" content="index" />
+    <meta name="robots" content="follow" />
+    <meta http-equiv="Cache-Control" content="max-age=200" />
+
+
+    
+</head>
+
+<body>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+<header>
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><img src="imagenes/logo-glc.svg" alt="Logo GLC" class="logo img-cae"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav" style="margin-right:-40px;">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item titulo-menu">
+                            <a class="nav-link" href="#" onclick="mostrarPaginaInicio();">Inicio</a>
+                        </li>
+                        <li class="nav-item titulo-menu">
+                            <a class="nav-link" href="#" onclick="mostrarPaginaNosotros();">Nosotros</a>
+                        </li>
+                        <li class=" nav-link dropdown titulo-menu">
+                            <a class="dropdown-toggle" style="text-decoration: none; color: #000000; font-size: 1.3rem;
+              color: #000000;" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Servicios
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#" onclick="mostrarPaginaSoldadurayPaileria();">Soldadura y Paileria</a></li>
+                                <li><a class="dropdown-item" href="#" onclick="mostrarPaginaRoladoplaca();">Rolado de placa</a></li>
+                                <li><a class="dropdown-item" href="#" onclick="mostrarPaginaFabricacion();">Fabricación y montaje</a></li>
+                                <li><a class="dropdown-item" href="#" onclick="mostrarPaginaObra();">Obra civil e industrial</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item titulo-menu">
+                            <a class="nav-link" href="#" onclick="mostrarPaginaExperiencia();">Experiencia</a>
+                        </li>
+                        <li class="nav-item titulo-menu">
+                            <a class="nav-link" href="#" onclick="mostrarPaginaContacto();">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+</header>
+    
+<div id="botonWhatsApp">
+    <a href="https://wa.me/524646470348" target="_blank" class="hvr-grow">
+        <script src="https://cdn.lordicon.com/lordicon.js"></script>
+        <lord-icon src="https://cdn.lordicon.com/dnphlhar.json" 
+        trigger="loop" delay="1000" state="morph-circle" style="width:80px;height:80px"
+        colors="primary:#3066B4,secondary:#F5C54D">
+        </lord-icon>
+    </a>
+</div>
+    
+<main id="contenedorPrincipal">
+</main>
+
+<footer>
+    <div class="container-fluid piedepagina text-white" data-aos="flip-right" data-aos-duration="2000">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-12 col-md-3">
+                    <a href="index.html"><img src="imagenes/logo-glc.svg" alt="Logo GLC" class="logo-footer"></a>
+                </div>
+
+                <div class="col-12 col-md-3 my-3 vertical" style="
+                  padding-top: 30px;
+                  padding-bottom: 10px; padding-left: 30px;">
+                    <p class="titulo-footer">
+                        <lord-icon src="https://cdn.lordicon.com/lemrzdkt.json" trigger="hover"
+                            colors="primary:#3066B4,secondary:#F5C54D" style="width:3rem;height:3rem;">
+                        </lord-icon>
+                        CONTÁCTANOS
+                    </p>
+                    <br>
+                    <a href="https://wa.me/524646470348" target="_blank" class="text-white" style="text-decoration: none; padding-left: 1rem;"><i
+                            class="bi bi-telephone-fill" style="color: #F5C54D;"></i> ( 01-464) 647-0348</i></a><br>
+                    <a  class="text-white"
+                        style="text-decoration: none; padding-left: 1rem;" href="https://maps.app.goo.gl/TWs8bavMKbYjc7St8" target="_blank"><i class="bi bi-geo-alt-fill"
+                            style="color: #F5C54D;"></i> Visítanos <strong style="color: #F5C54D;">AQUÍ</strong></a>
+                </div>
+
+
+                <div class="col-12 col-md-3 my-3 vertical">
+                    <p class="titulo-footer" style="
+                      padding-top: 30px;
+                      padding-bottom: 10px; padding-left: 30px;">
+                        <lord-icon src="https://cdn.lordicon.com/sjoccsdj.json" trigger="hover"
+                            colors="primary:#3066B4,secondary:#F5C54D" style="width:3rem;height:3rem">
+                        </lord-icon> PRIVACIDAD
+                    </p>
+
+                    <p class="text-white" style="text-decoration: none; padding-left: 2rem;">
+                        <a class="nav-link" href="#" onclick="mostrarPaginaTerminos()"> 
+                            <i class="bi bi-shield-fill-check" style="color: #F5C54D;"></i> Términos y condiciones</a>
+                    </p>
+
+                    <p class="text-white" style="text-decoration: none; padding-left: 2rem;">
+                        <a class="nav-link" href="#" onclick="mostrarPaginaPolitica()"> 
+                            <i class="bi bi-lock-fill" style="color: #F5C54D;"></i> Política de calidad</a>
+                    </p>
+                  
+
+                    <p class="text-white" style="text-decoration: none; padding-left: 2rem;">
+                        <a class="nav-link" href="#" onclick="mostrarPaginaFicha()"> 
+                            <i class="bi bi-postcard-fill" style="color: #F5C54D;"></i> Ficha técnica</a>
+                    </p>
+                  
+                
+                   
+                </div>
+
+                <div class="col-12 col-md-3 my-3 vertical" style="
+                  padding-top: 30px;
+                  padding-bottom: 10px; padding-left: 30px;">
+                    <p class="titulo-footer">
+                        <lord-icon src="https://cdn.lordicon.com/fozsorqm.json" trigger="hover"
+                            colors="primary:#3066B4,secondary:#F5C54D"
+                            style="width:3rem;height:3rem;padding-left: 0px;">
+                        </lord-icon>
+                        SÍGUENOS EN REDES
+                    </p>
+                    <a class="iconoredes hvr-grow" href="https://www.facebook.com/gruasagm" target="_blank"
+                        rel="noopener noreferrer" style="margin: -1rem;">
+                        <lord-icon src="https://cdn.lordicon.com/cxauoejw.json" trigger="hover"
+                            colors="primary:#3066B4,secondary:#F5C54D" style="width:5rem;height:5rem;">
+                        </lord-icon>
+                    </a>
+                    &nbsp;
+                    <a class="iconoredes hvr-grow" href="https://www.flickr.com/photos/132465235@N06/" target="_blank"
+                        rel="noopener noreferrer" style="margin: rem;">
+                        <lord-icon src="https://cdn.lordicon.com/kzccaxpj.json" trigger="hover"
+                            colors="primary:#3066B4,secondary:#F5C54D" style="width:5rem;height:5rem;">
+                        </lord-icon>
+                    </a>
+                    &nbsp;
+                    <a class="iconoredes hvr-grow"
+                        href="https://www.linkedin.com/in/gr%C3%BAas-agm-salamanca-b73620104/" target="_blank"
+                        rel="noopener noreferrer" style="margin: -1rem;">
+                        <lord-icon src="https://cdn.lordicon.com/dsdlqjde.json" trigger="hover"
+                            colors="primary:#3066B4,secondary:#F5C54D" style="width:5rem;height:5rem;">
+                        </lord-icon>
+                    </a>
+                    &nbsp;
+                    <a class="iconoredes hvr-grow"
+                        href="https://www.youtube.com/channel/UCxaPUd413qCP70K7EwpX2Iw?view_as=subscriber"
+                        target="_blank" rel="noopener noreferrer" style="margin: -.5rem;">
+                        <lord-icon src="https://cdn.lordicon.com/gvdkosit.json" trigger="hover"
+                            colors="primary:#3066B4,secondary:#F5C54D" style="width:5rem;height:5rem;">
+                        </lord-icon>
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="row my-5">
+                <div class="col-12 text-center">
+                    <hr style="color: #D9D9D9; height: 2px;">
+                    <p class="text-white"> TRGD | © Todos los derechos reservados</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+</body>
+<script src="index.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script src="https://cdn.lordicon.com/lordicon.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+
+</html>

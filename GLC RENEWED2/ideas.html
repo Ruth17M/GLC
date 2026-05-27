@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+            font-size: 2.5em;
+        }
+        .container {
+            padding: 40px;
+        }
+        .hero {
+            background-color: #f4f4f4;
+            padding: 40px;
+            text-align: center;
+        }
+        .hero h1 {
+            margin: 0;
+            font-size: 3em;
+        }
+        .services {
+            display: flex;
+            flex-direction: column;
+            padding: 20px 0;
+        }
+        .service {
+            display: flex;
+            align-items: center;
+            background-color: #fff;
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .service + .service {
+            border-top: 2px solid #f4f4f4;
+        }
+        .service img {
+            width: 300px;
+            height: auto;
+            border-radius: 10px;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+        .service-content {
+            flex: 1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .service h2 {
+            margin: 0;
+            font-size: 2em;
+            font-weight: bold;
+        }
+        .service-description {
+            margin-left: 20px;
+            font-size: 1.2em;
+            flex: 1;
+        }
+        .service button {
+            padding: 15px;
+            background-color: #333;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.2em;
+            margin-left: 20px;
+        }
+        .service button::after {
+            content: '→';
+            font-size: 1.2em;
+            color: #fff;
+        }
+        .service button:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Constructopia</h1>
+    </header>
+    <div class="container">
+        <div class="hero">
+            <h1>Bienvenidos a Constructopia</h1>
+            <p>Tu socio ideal en la manufactura.</p>
+        </div>
+        <div class="services">
+            <div class="service">
+                <img src="https://via.placeholder.com/300" alt="Imagen del servicio">
+                <div class="service-content">
+                    <div class="service-info">
+                        <h2>Calidad</h2>
+                        <p class="service-description">Productos de alta calidad.</p>
+                    </div>
+                    <button></button>
+                </div>
+            </div>
+            <div class="service">
+                <img src="https://via.placeholder.com/300" alt="Imagen del servicio">
+                <div class="service-content">
+                    <div class="service-info">
+                        <h2>Innovación</h2>
+                        <p class="service-description">Soluciones innovadoras.</p>
+                    </div>
+                    <button></button>
+                </div>
+            </div>
+            <div class="service">
+                <img src="https://via.placeholder.com/300" alt="Imagen del servicio">
+                <div class="service-content">
+                    <div class="service-info">
+                        <h2>Soporte</h2>
+                        <p class="service-description">Soporte 24/7.</p>
+                    </div>
+                    <button></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
